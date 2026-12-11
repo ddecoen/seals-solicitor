@@ -1,0 +1,71 @@
+{
+  "issue_no": 11,
+  "motto": "All the Seals news fit to print",
+  "kicker": "Offseason Update",
+  "headline": "Five Signings, and the Big One Still to Come",
+  "dek": "The Seals added an outfielder, a third baseman, a fourth outfielder and two relievers in the first wave of free agency. Two bullpen arms from last year's staff signed elsewhere, and the front office is still working on an ace.",
+  "byline": "By the Solicitor Seals desk",
+  "skip_games": true,
+  "stat_strip": [["5", "Free agents signed"], ["3", "Position players"], ["2", "Pitchers"], ["0", "First-round picks"]],
+  "lead": [
+    "The first round of free agency is in the books, and the Seals were busy. They signed center fielder Joel Lasch, third baseman Antonio Rice, outfielder Dennis Torres and relievers Rory Kelly and Greg Blackman. None of them cost the Seals a player or a pick.",
+    "\"We said we'd fill innings smart, and we said we'd add depth around the young guys. That's what this was,\" the Seals' general manager said. \"It's not the headline move. That one's still coming.\""
+  ]
+  ,
+  "sections": [
+    {
+      "label": "The signings",
+      "heading": "Who the Seals added",
+      "paragraphs": [
+        "**Joel Lasch**, 34, CF. Lasch played 155 games for Sugar Land last year and hit .248/.312/.383 with 10 home runs. He also had a big night against the Seals: he was the Player of the Game in Sugar Land's 12-2 win at San Francisco on Sept. 27. Scouts think there is more power in the bat than last season showed, and he keeps the ball on the ground, which is what the front office wants from its non-sluggers.",
+        "**Antonio Rice**, 31, 3B. A switch-hitter who played 36 games for Richmond and hit .276/.337/.460. He gives the Seals a veteran at third base and some power from both sides of the plate.",
+        "**Dennis Torres**, 28, LF. Torres hit .274 with a .394 on-base percentage in 57 games for Rocket City. He runs well and can play center and left, which makes him a natural fourth outfielder and late-inning defensive replacement.",
+        "**Rory Kelly**, 33, RHP. Kelly split 2145 between Norwich and Dayton, which acquired him at the deadline, and had a 4.68 ERA in 105 2/3 innings of relief. He gets ground balls on about six of every ten balls in play and averaged nearly two innings an appearance.",
+        "**Greg Blackman**, 30, RHP. Blackman did not pitch in the majors last year. He misses bats, and he walks too many hitters. The Seals are betting they can get the first without as much of the second."
+      ],
+      "table": {
+        "headers": ["Player", "Age", "Pos", "2145 team", "2145 line"],
+        "aligns": ["left", "right", "left", "left", "right"],
+        "rows": [
+          ["Joel Lasch", "34", "CF", "Sugar Land", ".248/.312/.383, 10 HR"],
+          ["Antonio Rice", "31", "3B", "Richmond", ".276/.337/.460, 3 HR"],
+          ["Dennis Torres", "28", "LF", "Rocket City", ".274/.394/.397, 4 HR"],
+          ["Rory Kelly", "33", "RHP", "Norwich/Dayton", "4.68 ERA, 105 2/3 IP"],
+          ["Greg Blackman", "30", "RHP", "None", "Did not pitch in MLBC"]
+        ],
+        "note": "Major league statistics only."
+      }
+    },
+    {
+      "label": "The departures",
+      "heading": "Perrins and Ramos sign elsewhere",
+      "paragraphs": [
+        "Jesus Perrins, who went 12-3 out of the Seals' bullpen last year, signed with Casper. Lew Ramos, who made seven starts and saved five games, signed with Omaha. Woodrow Flowers and Jim Hughes have retired.",
+        "Raymond Holt, Alfonso Cradle, Barbeque Hat, Roberto Larimore and Paul Wilkerson are still unsigned. \"We haven't closed the door on anybody,\" the GM said."
+      ]
+    },
+    {
+      "label": "The draft",
+      "heading": "A quiet draft by design",
+      "paragraphs": [
+        "The Seals did not pick in the first round. That pick went to acquire Tormund Giantsbane, and nobody in the front office is second-guessing it. The club still holds the No. 1 overall pick in 2148."
+      ]
+    },
+    {
+      "label": "The big one",
+      "heading": "Still shopping for an ace",
+      "paragraphs": [
+        "The signings fill out the roster, but they do not change the biggest need. The Seals still do not have a starter who had an ERA under 4.00 last year, and the bullpen, even with Kelly and Blackman, is thin behind Clarence Kampen.",
+        "\"We've got a deal we like on the table for a front-line starter,\" the GM said. \"It's not done until it's done. But I feel good about where it's headed.\""
+      ]
+    },
+    {
+      "label": "Up next",
+      "heading": "The rest of free agency",
+      "paragraphs": [
+        "The second wave of free agency is still to come. The Solicitor will be back with the rest of the offseason and with Opening Day."
+      ]
+    }
+  ],
+  "footer": "Offseason update. 2145 figures are counted from MLBC box scores; roster moves are from the league file after the draft and the first round of free agency."
+}

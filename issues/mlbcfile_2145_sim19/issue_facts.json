@@ -1,0 +1,3068 @@
+{
+ "team": "San Francisco",
+ "team_full": "San Francisco Seals",
+ "issue_no": 8,
+ "through": "2145-10-12",
+ "through_str": "October 12, 2145",
+ "period_start": "2145-10-01",
+ "period_start_str": "October 1",
+ "league": "RL",
+ "division": "RL West",
+ "season": {
+  "W": 90,
+  "L": 72,
+  "RS": 882,
+  "RA": 838,
+  "home": [
+   44,
+   37
+  ],
+  "road": [
+   46,
+   35
+  ],
+  "one_run": [
+   33,
+   15
+  ],
+  "extras": [
+   8,
+   4
+  ],
+  "streak": "W5",
+  "last10": "8-2",
+  "G": 162,
+  "pct": 0.5555555555555556,
+  "pyth_W": 84.8
+ },
+ "prior": {
+  "W": 82,
+  "L": 69,
+  "RS": 805,
+  "RA": 800,
+  "home": [
+   44,
+   37
+  ],
+  "road": [
+   38,
+   32
+  ],
+  "one_run": [
+   30,
+   14
+  ],
+  "extras": [
+   8,
+   4
+  ],
+  "streak": "W3",
+  "last10": "5-5",
+  "G": 151,
+  "pct": 0.543046357615894,
+  "pyth_W": 75.9
+ },
+ "period": {
+  "W": 8,
+  "L": 3,
+  "RS": 77,
+  "RA": 38,
+  "home": [
+   0,
+   0
+  ],
+  "road": [
+   8,
+   3
+  ],
+  "one_run": [
+   3,
+   1
+  ],
+  "extras": [
+   0,
+   0
+  ],
+  "streak": "W5",
+  "last10": "8-2",
+  "G": 11,
+  "pct": 0.7272727272727273,
+  "pyth_W": 8.6
+ },
+ "standings": [
+  {
+   "team": "Lake Elsinore",
+   "W": 93,
+   "L": 69,
+   "RS": 948,
+   "RA": 860,
+   "home": [
+    44,
+    37
+   ],
+   "road": [
+    49,
+    32
+   ],
+   "one_run": [
+    16,
+    16
+   ],
+   "extras": [
+    4,
+    3
+   ],
+   "streak": "L5",
+   "last10": "3-7",
+   "G": 162,
+   "pct": 0.5740740740740741,
+   "pyth_W": 88.2,
+   "GB": 0.0
+  },
+  {
+   "team": "San Francisco",
+   "W": 90,
+   "L": 72,
+   "RS": 882,
+   "RA": 838,
+   "home": [
+    44,
+    37
+   ],
+   "road": [
+    46,
+    35
+   ],
+   "one_run": [
+    33,
+    15
+   ],
+   "extras": [
+    8,
+    4
+   ],
+   "streak": "W5",
+   "last10": "8-2",
+   "G": 162,
+   "pct": 0.5555555555555556,
+   "pyth_W": 84.8,
+   "GB": 3.0
+  },
+  {
+   "team": "Omaha",
+   "W": 76,
+   "L": 86,
+   "RS": 816,
+   "RA": 884,
+   "home": [
+    37,
+    44
+   ],
+   "road": [
+    39,
+    42
+   ],
+   "one_run": [
+    22,
+    20
+   ],
+   "extras": [
+    7,
+    6
+   ],
+   "streak": "L4",
+   "last10": "3-7",
+   "G": 162,
+   "pct": 0.4691358024691358,
+   "pyth_W": 75.1,
+   "GB": 17.0
+  },
+  {
+   "team": "Oklahoma City",
+   "W": 75,
+   "L": 87,
+   "RS": 835,
+   "RA": 895,
+   "home": [
+    38,
+    43
+   ],
+   "road": [
+    37,
+    44
+   ],
+   "one_run": [
+    22,
+    26
+   ],
+   "extras": [
+    5,
+    9
+   ],
+   "streak": "W2",
+   "last10": "4-6",
+   "G": 162,
+   "pct": 0.46296296296296297,
+   "pyth_W": 75.9,
+   "GB": 18.0
+  },
+  {
+   "team": "Las Vegas",
+   "W": 66,
+   "L": 96,
+   "RS": 751,
+   "RA": 824,
+   "home": [
+    33,
+    48
+   ],
+   "road": [
+    33,
+    48
+   ],
+   "one_run": [
+    24,
+    30
+   ],
+   "extras": [
+    6,
+    6
+   ],
+   "streak": "L4",
+   "last10": "3-7",
+   "G": 162,
+   "pct": 0.4074074074074074,
+   "pyth_W": 74.1,
+   "GB": 27.0
+  }
+ ],
+ "standings_prev": [
+  {
+   "team": "Lake Elsinore",
+   "W": 92,
+   "L": 62,
+   "RS": 918,
+   "RA": 801,
+   "home": [
+    43,
+    30
+   ],
+   "road": [
+    49,
+    32
+   ],
+   "one_run": [
+    16,
+    14
+   ],
+   "extras": [
+    4,
+    3
+   ],
+   "streak": "W4",
+   "last10": "7-3",
+   "G": 154,
+   "pct": 0.5974025974025974,
+   "pyth_W": 86.6,
+   "GB": 0.0
+  },
+  {
+   "team": "San Francisco",
+   "W": 82,
+   "L": 69,
+   "RS": 805,
+   "RA": 800,
+   "home": [
+    44,
+    37
+   ],
+   "road": [
+    38,
+    32
+   ],
+   "one_run": [
+    30,
+    14
+   ],
+   "extras": [
+    8,
+    4
+   ],
+   "streak": "W3",
+   "last10": "5-5",
+   "G": 151,
+   "pct": 0.543046357615894,
+   "pyth_W": 75.9,
+   "GB": 8.5
+  },
+  {
+   "team": "Omaha",
+   "W": 74,
+   "L": 82,
+   "RS": 776,
+   "RA": 837,
+   "home": [
+    37,
+    44
+   ],
+   "road": [
+    37,
+    38
+   ],
+   "one_run": [
+    22,
+    19
+   ],
+   "extras": [
+    7,
+    6
+   ],
+   "streak": "L3",
+   "last10": "2-8",
+   "G": 156,
+   "pct": 0.47435897435897434,
+   "pyth_W": 72.6,
+   "GB": 19.0
+  },
+  {
+   "team": "Oklahoma City",
+   "W": 71,
+   "L": 84,
+   "RS": 813,
+   "RA": 866,
+   "home": [
+    36,
+    41
+   ],
+   "road": [
+    35,
+    43
+   ],
+   "one_run": [
+    21,
+    25
+   ],
+   "extras": [
+    5,
+    9
+   ],
+   "streak": "L7",
+   "last10": "3-7",
+   "G": 155,
+   "pct": 0.45806451612903226,
+   "pyth_W": 73.0,
+   "GB": 21.5
+  },
+  {
+   "team": "Las Vegas",
+   "W": 65,
+   "L": 90,
+   "RS": 732,
+   "RA": 790,
+   "home": [
+    32,
+    46
+   ],
+   "road": [
+    33,
+    44
+   ],
+   "one_run": [
+    23,
+    28
+   ],
+   "extras": [
+    6,
+    6
+   ],
+   "streak": "W2",
+   "last10": "7-3",
+   "G": 155,
+   "pct": 0.41935483870967744,
+   "pyth_W": 72.1,
+   "GB": 27.5
+  }
+ ],
+ "league_standings": {
+  "RL East": [
+   {
+    "team": "Richmond",
+    "W": 90,
+    "L": 71,
+    "RS": 874,
+    "RA": 741,
+    "home": [
+     48,
+     33
+    ],
+    "road": [
+     42,
+     38
+    ],
+    "one_run": [
+     28,
+     24
+    ],
+    "extras": [
+     3,
+     9
+    ],
+    "streak": "W1",
+    "last10": "6-4",
+    "G": 161,
+    "pct": 0.5590062111801242,
+    "pyth_W": 92.6,
+    "GB": 0.0
+   },
+   {
+    "team": "Dayton",
+    "W": 87,
+    "L": 75,
+    "RS": 908,
+    "RA": 811,
+    "home": [
+     42,
+     39
+    ],
+    "road": [
+     45,
+     36
+    ],
+    "one_run": [
+     16,
+     26
+    ],
+    "extras": [
+     7,
+     9
+    ],
+    "streak": "L2",
+    "last10": "5-5",
+    "G": 162,
+    "pct": 0.5370370370370371,
+    "pyth_W": 89.3,
+    "GB": 3.5
+   },
+   {
+    "team": "Norwich",
+    "W": 73,
+    "L": 89,
+    "RS": 700,
+    "RA": 818,
+    "home": [
+     37,
+     44
+    ],
+    "road": [
+     36,
+     45
+    ],
+    "one_run": [
+     24,
+     28
+    ],
+    "extras": [
+     10,
+     6
+    ],
+    "streak": "L1",
+    "last10": "5-5",
+    "G": 162,
+    "pct": 0.4506172839506173,
+    "pyth_W": 69.5,
+    "GB": 17.5
+   },
+   {
+    "team": "Bangor",
+    "W": 70,
+    "L": 92,
+    "RS": 729,
+    "RA": 801,
+    "home": [
+     37,
+     44
+    ],
+    "road": [
+     33,
+     48
+    ],
+    "one_run": [
+     23,
+     33
+    ],
+    "extras": [
+     10,
+     8
+    ],
+    "streak": "L1",
+    "last10": "7-3",
+    "G": 162,
+    "pct": 0.43209876543209874,
+    "pyth_W": 74.0,
+    "GB": 20.5
+   },
+   {
+    "team": "Rome",
+    "W": 66,
+    "L": 95,
+    "RS": 789,
+    "RA": 910,
+    "home": [
+     34,
+     46
+    ],
+    "road": [
+     32,
+     49
+    ],
+    "one_run": [
+     19,
+     17
+    ],
+    "extras": [
+     6,
+     8
+    ],
+    "streak": "L2",
+    "last10": "4-6",
+    "G": 161,
+    "pct": 0.40993788819875776,
+    "pyth_W": 70.0,
+    "GB": 24.0
+   }
+  ],
+  "RL Central": [
+   {
+    "team": "Peoria",
+    "W": 100,
+    "L": 62,
+    "RS": 859,
+    "RA": 724,
+    "home": [
+     57,
+     24
+    ],
+    "road": [
+     43,
+     38
+    ],
+    "one_run": [
+     38,
+     23
+    ],
+    "extras": [
+     9,
+     4
+    ],
+    "streak": "W6",
+    "last10": "7-3",
+    "G": 162,
+    "pct": 0.6172839506172839,
+    "pyth_W": 93.6,
+    "GB": 0.0
+   },
+   {
+    "team": "Erie",
+    "W": 96,
+    "L": 66,
+    "RS": 772,
+    "RA": 718,
+    "home": [
+     43,
+     38
+    ],
+    "road": [
+     53,
+     28
+    ],
+    "one_run": [
+     29,
+     15
+    ],
+    "extras": [
+     10,
+     5
+    ],
+    "streak": "W1",
+    "last10": "6-4",
+    "G": 162,
+    "pct": 0.5925925925925926,
+    "pyth_W": 86.4,
+    "GB": 4.0
+   },
+   {
+    "team": "Midland",
+    "W": 92,
+    "L": 70,
+    "RS": 857,
+    "RA": 729,
+    "home": [
+     47,
+     34
+    ],
+    "road": [
+     45,
+     36
+    ],
+    "one_run": [
+     24,
+     27
+    ],
+    "extras": [
+     9,
+     9
+    ],
+    "streak": "W1",
+    "last10": "5-5",
+    "G": 162,
+    "pct": 0.5679012345679012,
+    "pyth_W": 92.9,
+    "GB": 8.0
+   },
+   {
+    "team": "Sugar Land",
+    "W": 74,
+    "L": 88,
+    "RS": 863,
+    "RA": 981,
+    "home": [
+     31,
+     50
+    ],
+    "road": [
+     43,
+     38
+    ],
+    "one_run": [
+     28,
+     26
+    ],
+    "extras": [
+     10,
+     8
+    ],
+    "streak": "L2",
+    "last10": "5-5",
+    "G": 162,
+    "pct": 0.4567901234567901,
+    "pyth_W": 71.5,
+    "GB": 26.0
+   },
+   {
+    "team": "Auckland",
+    "W": 66,
+    "L": 96,
+    "RS": 888,
+    "RA": 937,
+    "home": [
+     36,
+     45
+    ],
+    "road": [
+     30,
+     51
+    ],
+    "one_run": [
+     13,
+     33
+    ],
+    "extras": [
+     2,
+     12
+    ],
+    "streak": "W2",
+    "last10": "6-4",
+    "G": 162,
+    "pct": 0.4074074074074074,
+    "pyth_W": 77.0,
+    "GB": 34.0
+   }
+  ],
+  "RL West": [
+   {
+    "team": "Lake Elsinore",
+    "W": 93,
+    "L": 69,
+    "RS": 948,
+    "RA": 860,
+    "home": [
+     44,
+     37
+    ],
+    "road": [
+     49,
+     32
+    ],
+    "one_run": [
+     16,
+     16
+    ],
+    "extras": [
+     4,
+     3
+    ],
+    "streak": "L5",
+    "last10": "3-7",
+    "G": 162,
+    "pct": 0.5740740740740741,
+    "pyth_W": 88.2,
+    "GB": 0.0
+   },
+   {
+    "team": "San Francisco",
+    "W": 90,
+    "L": 72,
+    "RS": 882,
+    "RA": 838,
+    "home": [
+     44,
+     37
+    ],
+    "road": [
+     46,
+     35
+    ],
+    "one_run": [
+     33,
+     15
+    ],
+    "extras": [
+     8,
+     4
+    ],
+    "streak": "W5",
+    "last10": "8-2",
+    "G": 162,
+    "pct": 0.5555555555555556,
+    "pyth_W": 84.8,
+    "GB": 3.0
+   },
+   {
+    "team": "Omaha",
+    "W": 76,
+    "L": 86,
+    "RS": 816,
+    "RA": 884,
+    "home": [
+     37,
+     44
+    ],
+    "road": [
+     39,
+     42
+    ],
+    "one_run": [
+     22,
+     20
+    ],
+    "extras": [
+     7,
+     6
+    ],
+    "streak": "L4",
+    "last10": "3-7",
+    "G": 162,
+    "pct": 0.4691358024691358,
+    "pyth_W": 75.1,
+    "GB": 17.0
+   },
+   {
+    "team": "Oklahoma City",
+    "W": 75,
+    "L": 87,
+    "RS": 835,
+    "RA": 895,
+    "home": [
+     38,
+     43
+    ],
+    "road": [
+     37,
+     44
+    ],
+    "one_run": [
+     22,
+     26
+    ],
+    "extras": [
+     5,
+     9
+    ],
+    "streak": "W2",
+    "last10": "4-6",
+    "G": 162,
+    "pct": 0.46296296296296297,
+    "pyth_W": 75.9,
+    "GB": 18.0
+   },
+   {
+    "team": "Las Vegas",
+    "W": 66,
+    "L": 96,
+    "RS": 751,
+    "RA": 824,
+    "home": [
+     33,
+     48
+    ],
+    "road": [
+     33,
+     48
+    ],
+    "one_run": [
+     24,
+     30
+    ],
+    "extras": [
+     6,
+     6
+    ],
+    "streak": "L4",
+    "last10": "3-7",
+    "G": 162,
+    "pct": 0.4074074074074074,
+    "pyth_W": 74.1,
+    "GB": 27.0
+   }
+  ]
+ },
+ "log": [
+  {
+   "date": "2145-10-01",
+   "date_str": "October 1",
+   "home": false,
+   "opp": "Erie",
+   "opp_label": "@ Erie",
+   "score": "4-7",
+   "R": 4,
+   "RA": 7,
+   "H": 12,
+   "won": false,
+   "result": "L",
+   "innings": 9,
+   "potg": "Eddie Murray (ERI)",
+   "potg_is_seal": false,
+   "starter": "Manuel Tarbox",
+   "starter_line": {
+    "outs": 12,
+    "H": 5,
+    "R": 4,
+    "ER": 4,
+    "BB": 1,
+    "SO": 3,
+    "HR": 2
+   },
+   "starter_ip": "4",
+   "game_score": 38,
+   "decisions": {
+    "L": "Clarence Kampen",
+    "W": "Rich Coontz (ERI)",
+    "S": "Eddie Burns (ERI)"
+   },
+   "seal_hr": [],
+   "att": 47935
+  },
+  {
+   "date": "2145-10-02",
+   "date_str": "October 2",
+   "home": false,
+   "opp": "Rome",
+   "opp_label": "@ Rome",
+   "score": "1-5",
+   "R": 1,
+   "RA": 5,
+   "H": 4,
+   "won": false,
+   "result": "L",
+   "innings": 9,
+   "potg": "Samwise Gamgee (ROM)",
+   "potg_is_seal": false,
+   "starter": "Barbeque Hat",
+   "starter_line": {
+    "outs": 13,
+    "H": 5,
+    "R": 4,
+    "ER": 4,
+    "BB": 1,
+    "SO": 2,
+    "HR": 1
+   },
+   "starter_ip": "4 1/3",
+   "game_score": 38,
+   "decisions": {
+    "L": "Barbeque Hat",
+    "W": "Samwise Gamgee (ROM)"
+   },
+   "seal_hr": [],
+   "att": 4618
+  },
+  {
+   "date": "2145-10-03",
+   "date_str": "October 3",
+   "home": false,
+   "opp": "Rome",
+   "opp_label": "@ Rome",
+   "score": "6-5",
+   "R": 6,
+   "RA": 5,
+   "H": 8,
+   "won": true,
+   "result": "W",
+   "innings": 9,
+   "potg": "Frank Prater",
+   "potg_is_seal": true,
+   "starter": "Alfonso Cradle",
+   "starter_line": {
+    "outs": 18,
+    "H": 8,
+    "R": 5,
+    "ER": 5,
+    "BB": 2,
+    "SO": 4,
+    "HR": 0
+   },
+   "starter_ip": "6",
+   "game_score": 38,
+   "decisions": {
+    "W": "Alfonso Cradle",
+    "S": "Heath Hill",
+    "L": "Baader Meinhof (ROM)"
+   },
+   "seal_hr": [
+    "Frank Prater",
+    "Larry June"
+   ],
+   "att": 3652
+  },
+  {
+   "date": "2145-10-04",
+   "date_str": "October 4",
+   "home": false,
+   "opp": "Rome",
+   "opp_label": "@ Rome",
+   "score": "3-1",
+   "R": 3,
+   "RA": 1,
+   "H": 6,
+   "won": true,
+   "result": "W",
+   "innings": 9,
+   "potg": "Bill Sprecher",
+   "potg_is_seal": true,
+   "starter": "Wendell Sanders",
+   "starter_line": {
+    "outs": 18,
+    "H": 5,
+    "R": 1,
+    "ER": 1,
+    "BB": 3,
+    "SO": 4,
+    "HR": 0
+   },
+   "starter_ip": "6",
+   "game_score": 59,
+   "decisions": {
+    "W": "Wendell Sanders",
+    "S": "Jesus Perrins",
+    "L": "Doc Holliday (ROM)"
+   },
+   "seal_hr": [
+    "Bill Sprecher"
+   ],
+   "att": 3985
+  },
+  {
+   "date": "2145-10-06",
+   "date_str": "October 6",
+   "home": false,
+   "opp": "Erie",
+   "opp_label": "@ Erie",
+   "score": "1-0",
+   "R": 1,
+   "RA": 0,
+   "H": 5,
+   "won": true,
+   "result": "W",
+   "innings": 9,
+   "potg": "Tyree Forkin",
+   "potg_is_seal": true,
+   "starter": "Tyree Forkin",
+   "starter_line": {
+    "outs": 24,
+    "H": 6,
+    "R": 0,
+    "ER": 0,
+    "BB": 1,
+    "SO": 9,
+    "HR": 0
+   },
+   "starter_ip": "8",
+   "game_score": 78,
+   "decisions": {
+    "W": "Tyree Forkin",
+    "S": "Paul Olivas",
+    "L": "Alan Morgan (ERI)"
+   },
+   "seal_hr": [
+    "Joe Flynn"
+   ],
+   "att": 47256
+  },
+  {
+   "date": "2145-10-07",
+   "date_str": "October 7",
+   "home": false,
+   "opp": "Erie",
+   "opp_label": "@ Erie",
+   "score": "5-6",
+   "R": 5,
+   "RA": 6,
+   "H": 6,
+   "won": false,
+   "result": "L",
+   "innings": 9,
+   "potg": "Jason Fleece (ERI)",
+   "potg_is_seal": false,
+   "starter": "Manuel Tarbox",
+   "starter_line": {
+    "outs": 18,
+    "H": 4,
+    "R": 3,
+    "ER": 1,
+    "BB": 1,
+    "SO": 1,
+    "HR": 1
+   },
+   "starter_ip": "6",
+   "game_score": 56,
+   "decisions": {
+    "L": "Manuel Tarbox",
+    "W": "Billy Ray Valentine (ERI)",
+    "S": "Eddie Burns (ERI)"
+   },
+   "seal_hr": [
+    "Joe Flynn",
+    "Frank Craig",
+    "Michael Sirin"
+   ],
+   "att": 47579
+  },
+  {
+   "date": "2145-10-08",
+   "date_str": "October 8",
+   "home": false,
+   "opp": "Sugar Land",
+   "opp_label": "@ Sugar Land",
+   "score": "16-3",
+   "R": 16,
+   "RA": 3,
+   "H": 11,
+   "won": true,
+   "result": "W",
+   "innings": 9,
+   "potg": "Sung Jinwoo",
+   "potg_is_seal": true,
+   "starter": "Barbeque Hat",
+   "starter_line": {
+    "outs": 18,
+    "H": 7,
+    "R": 2,
+    "ER": 2,
+    "BB": 2,
+    "SO": 6,
+    "HR": 1
+   },
+   "starter_ip": "6",
+   "game_score": 54,
+   "decisions": {
+    "W": "Barbeque Hat",
+    "L": "Leo Boisse (SL)"
+   },
+   "seal_hr": [
+    "Sung Jinwoo",
+    "Joe Flynn",
+    "Frank Prater"
+   ],
+   "att": 20186
+  },
+  {
+   "date": "2145-10-09",
+   "date_str": "October 9",
+   "home": false,
+   "opp": "Sugar Land",
+   "opp_label": "@ Sugar Land",
+   "score": "15-2",
+   "R": 15,
+   "RA": 2,
+   "H": 18,
+   "won": true,
+   "result": "W",
+   "innings": 9,
+   "potg": "Joe McNiell",
+   "potg_is_seal": true,
+   "starter": "Alfonso Cradle",
+   "starter_line": {
+    "outs": 18,
+    "H": 4,
+    "R": 2,
+    "ER": 2,
+    "BB": 2,
+    "SO": 3,
+    "HR": 1
+   },
+   "starter_ip": "6",
+   "game_score": 57,
+   "decisions": {
+    "W": "Alfonso Cradle",
+    "L": "Gilbert Wood (SL)"
+   },
+   "seal_hr": [
+    "Sung Jinwoo",
+    "Frank Craig"
+   ],
+   "att": 18440
+  },
+  {
+   "date": "2145-10-10",
+   "date_str": "October 10",
+   "home": false,
+   "opp": "Lake Elsinore",
+   "opp_label": "@ Lake Elsinore",
+   "score": "6-5",
+   "R": 6,
+   "RA": 5,
+   "H": 12,
+   "won": true,
+   "result": "W",
+   "innings": 9,
+   "potg": "Joe Flynn",
+   "potg_is_seal": true,
+   "starter": "Wendell Sanders",
+   "starter_line": {
+    "outs": 4,
+    "H": 5,
+    "R": 5,
+    "ER": 4,
+    "BB": 2,
+    "SO": 1,
+    "HR": 0
+   },
+   "starter_ip": "1 1/3",
+   "game_score": 25,
+   "decisions": {
+    "W": "Raymond Holt",
+    "L": "Otis Milliron (LE)"
+   },
+   "seal_hr": [
+    "Sung Jinwoo"
+   ],
+   "att": 43312
+  },
+  {
+   "date": "2145-10-11",
+   "date_str": "October 11",
+   "home": false,
+   "opp": "Lake Elsinore",
+   "opp_label": "@ Lake Elsinore",
+   "score": "14-0",
+   "R": 14,
+   "RA": 0,
+   "H": 15,
+   "won": true,
+   "result": "W",
+   "innings": 9,
+   "potg": "Tyree Forkin",
+   "potg_is_seal": true,
+   "starter": "Tyree Forkin",
+   "starter_line": {
+    "outs": 27,
+    "H": 4,
+    "R": 0,
+    "ER": 0,
+    "BB": 1,
+    "SO": 8,
+    "HR": 0
+   },
+   "starter_ip": "9",
+   "game_score": 86,
+   "decisions": {
+    "W": "Tyree Forkin",
+    "L": "Ralph Bisaillon (LE)"
+   },
+   "seal_hr": [
+    "Sung Jinwoo"
+   ],
+   "att": 44410
+  },
+  {
+   "date": "2145-10-12",
+   "date_str": "October 12",
+   "home": false,
+   "opp": "Lake Elsinore",
+   "opp_label": "@ Lake Elsinore",
+   "score": "6-4",
+   "R": 6,
+   "RA": 4,
+   "H": 8,
+   "won": true,
+   "result": "W",
+   "innings": 9,
+   "potg": "Manuel Tarbox",
+   "potg_is_seal": true,
+   "starter": "Manuel Tarbox",
+   "starter_line": {
+    "outs": 25,
+    "H": 3,
+    "R": 2,
+    "ER": 1,
+    "BB": 4,
+    "SO": 3,
+    "HR": 0
+   },
+   "starter_ip": "8 1/3",
+   "game_score": 70,
+   "decisions": {
+    "W": "Manuel Tarbox",
+    "S": "Raymond Holt",
+    "L": "Mark Lawrence (LE)"
+   },
+   "seal_hr": [],
+   "att": 42976
+  }
+ ],
+ "batting_period": [
+  {
+   "name": "Sung Jinwoo",
+   "AB": 40,
+   "R": 14,
+   "H": 11,
+   "BI": 12,
+   "BB": 13,
+   "SO": 3,
+   "G": 11,
+   "2B": 2,
+   "HR": 4,
+   "PA": 53,
+   "AVG": 0.275,
+   "OBP": 0.4528301886792453,
+   "SLG": 0.625,
+   "OPS": 1.0778301886792452,
+   "3B": 0,
+   "SB": 0
+  },
+  {
+   "name": "Frank Craig",
+   "AB": 26,
+   "R": 4,
+   "H": 8,
+   "BI": 3,
+   "BB": 5,
+   "SO": 3,
+   "G": 10,
+   "HR": 2,
+   "PA": 31,
+   "AVG": 0.3076923076923077,
+   "OBP": 0.41935483870967744,
+   "SLG": 0.5384615384615384,
+   "OPS": 0.9578163771712158,
+   "2B": 0,
+   "3B": 0,
+   "SB": 0
+  },
+  {
+   "name": "Joe McNiell",
+   "AB": 34,
+   "R": 6,
+   "H": 13,
+   "BI": 8,
+   "BB": 3,
+   "SO": 3,
+   "G": 10,
+   "SB": 4,
+   "3B": 1,
+   "2B": 2,
+   "PA": 37,
+   "AVG": 0.38235294117647056,
+   "OBP": 0.43243243243243246,
+   "SLG": 0.5,
+   "OPS": 0.9324324324324325,
+   "HR": 0
+  },
+  {
+   "name": "Joe Flynn",
+   "AB": 41,
+   "R": 8,
+   "H": 12,
+   "BI": 12,
+   "BB": 6,
+   "SO": 4,
+   "G": 10,
+   "HR": 3,
+   "PA": 47,
+   "AVG": 0.2926829268292683,
+   "OBP": 0.3829787234042553,
+   "SLG": 0.5121951219512195,
+   "OPS": 0.8951738453554748,
+   "2B": 0,
+   "3B": 0,
+   "SB": 0
+  },
+  {
+   "name": "Burton Guster",
+   "AB": 45,
+   "R": 10,
+   "H": 15,
+   "BI": 4,
+   "BB": 8,
+   "SO": 7,
+   "G": 11,
+   "3B": 2,
+   "SB": 5,
+   "2B": 1,
+   "PA": 53,
+   "AVG": 0.3333333333333333,
+   "OBP": 0.4339622641509434,
+   "SLG": 0.4444444444444444,
+   "OPS": 0.8784067085953878,
+   "HR": 0
+  },
+  {
+   "name": "Jim Hughes",
+   "AB": 10,
+   "R": 4,
+   "H": 4,
+   "BI": 0,
+   "BB": 0,
+   "SO": 2,
+   "G": 5,
+   "PA": 10,
+   "AVG": 0.4,
+   "OBP": 0.4,
+   "SLG": 0.4,
+   "OPS": 0.8,
+   "2B": 0,
+   "3B": 0,
+   "HR": 0,
+   "SB": 0
+  },
+  {
+   "name": "Michael Sirin",
+   "AB": 38,
+   "R": 13,
+   "H": 11,
+   "BI": 5,
+   "BB": 8,
+   "SO": 10,
+   "G": 10,
+   "SB": 4,
+   "HR": 1,
+   "PA": 46,
+   "AVG": 0.2894736842105263,
+   "OBP": 0.41304347826086957,
+   "SLG": 0.3684210526315789,
+   "OPS": 0.7814645308924485,
+   "2B": 0,
+   "3B": 0
+  },
+  {
+   "name": "Frank Prater",
+   "AB": 38,
+   "R": 5,
+   "H": 7,
+   "BI": 6,
+   "BB": 4,
+   "SO": 11,
+   "G": 10,
+   "HR": 2,
+   "2B": 2,
+   "PA": 42,
+   "AVG": 0.18421052631578946,
+   "OBP": 0.2619047619047619,
+   "SLG": 0.39473684210526316,
+   "OPS": 0.6566416040100251,
+   "3B": 0,
+   "SB": 0
+  },
+  {
+   "name": "Larry June",
+   "AB": 41,
+   "R": 7,
+   "H": 10,
+   "BI": 8,
+   "BB": 4,
+   "SO": 2,
+   "G": 11,
+   "HR": 1,
+   "2B": 1,
+   "PA": 45,
+   "AVG": 0.24390243902439024,
+   "OBP": 0.3111111111111111,
+   "SLG": 0.34146341463414637,
+   "OPS": 0.6525745257452575,
+   "3B": 0,
+   "SB": 0
+  },
+  {
+   "name": "Bill Sprecher",
+   "AB": 36,
+   "R": 4,
+   "H": 7,
+   "BI": 9,
+   "BB": 3,
+   "SO": 12,
+   "G": 11,
+   "HR": 1,
+   "PA": 39,
+   "AVG": 0.19444444444444445,
+   "OBP": 0.2564102564102564,
+   "SLG": 0.2777777777777778,
+   "OPS": 0.5341880341880342,
+   "2B": 0,
+   "3B": 0,
+   "SB": 0
+  },
+  {
+   "name": "Roberto Larimore",
+   "AB": 14,
+   "R": 2,
+   "H": 2,
+   "BI": 1,
+   "BB": 0,
+   "SO": 0,
+   "G": 8,
+   "PA": 14,
+   "AVG": 0.14285714285714285,
+   "OBP": 0.14285714285714285,
+   "SLG": 0.14285714285714285,
+   "OPS": 0.2857142857142857,
+   "2B": 0,
+   "3B": 0,
+   "HR": 0,
+   "SB": 0
+  }
+ ],
+ "batting_season": [
+  {
+   "name": "Sung Jinwoo",
+   "AB": 564,
+   "R": 121,
+   "H": 169,
+   "BI": 157,
+   "BB": 105,
+   "SO": 83,
+   "G": 157,
+   "HR": 60,
+   "2B": 27,
+   "PA": 669,
+   "AVG": 0.299645390070922,
+   "OBP": 0.40956651718983555,
+   "SLG": 0.6666666666666666,
+   "OPS": 1.0762331838565022,
+   "3B": 0,
+   "SB": 0
+  },
+  {
+   "name": "Joe Flynn",
+   "AB": 635,
+   "R": 99,
+   "H": 193,
+   "BI": 100,
+   "BB": 65,
+   "SO": 86,
+   "G": 158,
+   "2B": 42,
+   "HR": 27,
+   "SB": 3,
+   "3B": 3,
+   "PA": 700,
+   "AVG": 0.30393700787401573,
+   "OBP": 0.36857142857142855,
+   "SLG": 0.5070866141732283,
+   "OPS": 0.8756580427446569
+  },
+  {
+   "name": "Burton Guster",
+   "AB": 654,
+   "R": 122,
+   "H": 210,
+   "BI": 76,
+   "BB": 63,
+   "SO": 117,
+   "G": 154,
+   "SB": 80,
+   "HR": 18,
+   "2B": 36,
+   "3B": 5,
+   "PA": 717,
+   "AVG": 0.3211009174311927,
+   "OBP": 0.3807531380753138,
+   "SLG": 0.4740061162079511,
+   "OPS": 0.8547592542832649
+  },
+  {
+   "name": "Michael Sirin",
+   "AB": 588,
+   "R": 111,
+   "H": 173,
+   "BI": 102,
+   "BB": 76,
+   "SO": 90,
+   "G": 154,
+   "HR": 22,
+   "2B": 35,
+   "SB": 37,
+   "3B": 1,
+   "PA": 664,
+   "AVG": 0.2942176870748299,
+   "OBP": 0.375,
+   "SLG": 0.46938775510204084,
+   "OPS": 0.8443877551020409
+  },
+  {
+   "name": "Larry June",
+   "AB": 588,
+   "R": 88,
+   "H": 153,
+   "BI": 93,
+   "BB": 73,
+   "SO": 88,
+   "G": 154,
+   "HR": 28,
+   "2B": 31,
+   "3B": 4,
+   "SB": 2,
+   "PA": 661,
+   "AVG": 0.2602040816326531,
+   "OBP": 0.34190620272314676,
+   "SLG": 0.46938775510204084,
+   "OPS": 0.8112939578251877
+  }
+ ],
+ "batting_season_all": [
+  {
+   "name": "Sung Jinwoo",
+   "AB": 564,
+   "R": 121,
+   "H": 169,
+   "BI": 157,
+   "BB": 105,
+   "SO": 83,
+   "G": 157,
+   "HR": 60,
+   "2B": 27,
+   "PA": 669,
+   "AVG": 0.299645390070922,
+   "OBP": 0.40956651718983555,
+   "SLG": 0.6666666666666666,
+   "OPS": 1.0762331838565022,
+   "3B": 0,
+   "SB": 0
+  },
+  {
+   "name": "Scott Hearn",
+   "AB": 62,
+   "R": 12,
+   "H": 22,
+   "BI": 10,
+   "BB": 6,
+   "SO": 2,
+   "G": 20,
+   "HR": 3,
+   "2B": 1,
+   "PA": 68,
+   "AVG": 0.3548387096774194,
+   "OBP": 0.4117647058823529,
+   "SLG": 0.5161290322580645,
+   "OPS": 0.9278937381404174,
+   "3B": 0,
+   "SB": 0
+  },
+  {
+   "name": "Jim Hughes",
+   "AB": 36,
+   "R": 8,
+   "H": 15,
+   "BI": 5,
+   "BB": 1,
+   "SO": 7,
+   "G": 23,
+   "2B": 1,
+   "PA": 37,
+   "AVG": 0.4166666666666667,
+   "OBP": 0.43243243243243246,
+   "SLG": 0.4444444444444444,
+   "OPS": 0.8768768768768769,
+   "3B": 0,
+   "HR": 0,
+   "SB": 0
+  },
+  {
+   "name": "Joe Flynn",
+   "AB": 635,
+   "R": 99,
+   "H": 193,
+   "BI": 100,
+   "BB": 65,
+   "SO": 86,
+   "G": 158,
+   "2B": 42,
+   "HR": 27,
+   "SB": 3,
+   "3B": 3,
+   "PA": 700,
+   "AVG": 0.30393700787401573,
+   "OBP": 0.36857142857142855,
+   "SLG": 0.5070866141732283,
+   "OPS": 0.8756580427446569
+  },
+  {
+   "name": "Burton Guster",
+   "AB": 654,
+   "R": 122,
+   "H": 210,
+   "BI": 76,
+   "BB": 63,
+   "SO": 117,
+   "G": 154,
+   "SB": 80,
+   "HR": 18,
+   "2B": 36,
+   "3B": 5,
+   "PA": 717,
+   "AVG": 0.3211009174311927,
+   "OBP": 0.3807531380753138,
+   "SLG": 0.4740061162079511,
+   "OPS": 0.8547592542832649
+  },
+  {
+   "name": "Michael Sirin",
+   "AB": 588,
+   "R": 111,
+   "H": 173,
+   "BI": 102,
+   "BB": 76,
+   "SO": 90,
+   "G": 154,
+   "HR": 22,
+   "2B": 35,
+   "SB": 37,
+   "3B": 1,
+   "PA": 664,
+   "AVG": 0.2942176870748299,
+   "OBP": 0.375,
+   "SLG": 0.46938775510204084,
+   "OPS": 0.8443877551020409
+  },
+  {
+   "name": "Tormund Giantsbane",
+   "AB": 105,
+   "R": 14,
+   "H": 28,
+   "BI": 21,
+   "BB": 12,
+   "SO": 24,
+   "G": 30,
+   "2B": 4,
+   "HR": 6,
+   "PA": 117,
+   "AVG": 0.26666666666666666,
+   "OBP": 0.3418803418803419,
+   "SLG": 0.47619047619047616,
+   "OPS": 0.818070818070818,
+   "3B": 0,
+   "SB": 0
+  },
+  {
+   "name": "Larry June",
+   "AB": 588,
+   "R": 88,
+   "H": 153,
+   "BI": 93,
+   "BB": 73,
+   "SO": 88,
+   "G": 154,
+   "HR": 28,
+   "2B": 31,
+   "3B": 4,
+   "SB": 2,
+   "PA": 661,
+   "AVG": 0.2602040816326531,
+   "OBP": 0.34190620272314676,
+   "SLG": 0.46938775510204084,
+   "OPS": 0.8112939578251877
+  },
+  {
+   "name": "Mario Martin",
+   "AB": 186,
+   "R": 28,
+   "H": 48,
+   "BI": 26,
+   "BB": 18,
+   "SO": 23,
+   "G": 49,
+   "2B": 11,
+   "HR": 6,
+   "SB": 1,
+   "3B": 1,
+   "PA": 204,
+   "AVG": 0.25806451612903225,
+   "OBP": 0.3235294117647059,
+   "SLG": 0.42473118279569894,
+   "OPS": 0.7482605945604048
+  },
+  {
+   "name": "Paul Wilkerson",
+   "AB": 412,
+   "R": 60,
+   "H": 120,
+   "BI": 50,
+   "BB": 37,
+   "SO": 67,
+   "G": 122,
+   "2B": 24,
+   "HR": 6,
+   "3B": 1,
+   "PA": 449,
+   "AVG": 0.2912621359223301,
+   "OBP": 0.34966592427616927,
+   "SLG": 0.39805825242718446,
+   "OPS": 0.7477241767033538,
+   "SB": 0
+  },
+  {
+   "name": "Roberto Larimore",
+   "AB": 452,
+   "R": 55,
+   "H": 127,
+   "BI": 46,
+   "BB": 30,
+   "SO": 44,
+   "G": 145,
+   "2B": 24,
+   "HR": 6,
+   "SB": 4,
+   "3B": 2,
+   "PA": 482,
+   "AVG": 0.2809734513274336,
+   "OBP": 0.3257261410788382,
+   "SLG": 0.3827433628318584,
+   "OPS": 0.7084695039106965
+  },
+  {
+   "name": "Joe McNiell",
+   "AB": 281,
+   "R": 44,
+   "H": 74,
+   "BI": 34,
+   "BB": 33,
+   "SO": 51,
+   "G": 126,
+   "SB": 21,
+   "2B": 10,
+   "HR": 3,
+   "3B": 2,
+   "PA": 314,
+   "AVG": 0.26334519572953735,
+   "OBP": 0.34076433121019106,
+   "SLG": 0.34519572953736655,
+   "OPS": 0.6859600607475576
+  },
+  {
+   "name": "Bryant Aly",
+   "AB": 396,
+   "R": 41,
+   "H": 103,
+   "BI": 49,
+   "BB": 37,
+   "SO": 69,
+   "G": 119,
+   "2B": 9,
+   "3B": 1,
+   "HR": 9,
+   "PA": 433,
+   "AVG": 0.2601010101010101,
+   "OBP": 0.3233256351039261,
+   "SLG": 0.3560606060606061,
+   "OPS": 0.6793862411645322,
+   "SB": 0
+  },
+  {
+   "name": "Frank Craig",
+   "AB": 178,
+   "R": 20,
+   "H": 47,
+   "BI": 14,
+   "BB": 20,
+   "SO": 22,
+   "G": 76,
+   "2B": 6,
+   "SB": 1,
+   "HR": 2,
+   "PA": 198,
+   "AVG": 0.2640449438202247,
+   "OBP": 0.3383838383838384,
+   "SLG": 0.33146067415730335,
+   "OPS": 0.6698445125411417,
+   "3B": 0
+  },
+  {
+   "name": "Frank Prater",
+   "AB": 38,
+   "R": 5,
+   "H": 7,
+   "BI": 6,
+   "BB": 4,
+   "SO": 11,
+   "G": 10,
+   "HR": 2,
+   "2B": 2,
+   "PA": 42,
+   "AVG": 0.18421052631578946,
+   "OBP": 0.2619047619047619,
+   "SLG": 0.39473684210526316,
+   "OPS": 0.6566416040100251,
+   "3B": 0,
+   "SB": 0
+  },
+  {
+   "name": "Bill Sprecher",
+   "AB": 436,
+   "R": 54,
+   "H": 89,
+   "BI": 64,
+   "BB": 37,
+   "SO": 120,
+   "G": 140,
+   "2B": 17,
+   "HR": 17,
+   "3B": 1,
+   "PA": 473,
+   "AVG": 0.20412844036697247,
+   "OBP": 0.266384778012685,
+   "SLG": 0.3646788990825688,
+   "OPS": 0.6310636770952538,
+   "SB": 0
+  }
+ ],
+ "pitching_period": [
+  {
+   "name": "Manuel Tarbox",
+   "G": 3,
+   "GS": 3,
+   "outs": 55,
+   "H": 12,
+   "R": 9,
+   "ER": 6,
+   "BB": 6,
+   "SO": 7,
+   "HR": 3,
+   "L": 1,
+   "W": 1,
+   "S": 0,
+   "BS": 0,
+   "IP": "18 1/3",
+   "ERA": 2.9454545454545453,
+   "WHIP": 0.9818181818181818,
+   "K9": 3.4363636363636365
+  },
+  {
+   "name": "Tyree Forkin",
+   "G": 2,
+   "GS": 2,
+   "outs": 51,
+   "H": 10,
+   "R": 0,
+   "ER": 0,
+   "BB": 2,
+   "SO": 17,
+   "HR": 0,
+   "W": 2,
+   "L": 0,
+   "S": 0,
+   "BS": 0,
+   "IP": "17",
+   "ERA": 0.0,
+   "WHIP": 0.7058823529411765,
+   "K9": 9.0
+  },
+  {
+   "name": "Alfonso Cradle",
+   "G": 2,
+   "GS": 2,
+   "outs": 36,
+   "H": 12,
+   "R": 7,
+   "ER": 7,
+   "BB": 4,
+   "SO": 7,
+   "HR": 1,
+   "W": 2,
+   "L": 0,
+   "S": 0,
+   "BS": 0,
+   "IP": "12",
+   "ERA": 5.25,
+   "WHIP": 1.3333333333333333,
+   "K9": 5.25
+  },
+  {
+   "name": "Barbeque Hat",
+   "G": 2,
+   "GS": 2,
+   "outs": 31,
+   "H": 12,
+   "R": 6,
+   "ER": 6,
+   "BB": 3,
+   "SO": 8,
+   "HR": 2,
+   "L": 1,
+   "W": 1,
+   "S": 0,
+   "BS": 0,
+   "IP": "10 1/3",
+   "ERA": 5.225806451612903,
+   "WHIP": 1.4516129032258065,
+   "K9": 6.967741935483871
+  },
+  {
+   "name": "Wendell Sanders",
+   "G": 2,
+   "GS": 2,
+   "outs": 22,
+   "H": 10,
+   "R": 6,
+   "ER": 5,
+   "BB": 5,
+   "SO": 5,
+   "HR": 0,
+   "W": 1,
+   "L": 0,
+   "S": 0,
+   "BS": 0,
+   "IP": "7 1/3",
+   "ERA": 6.136363636363637,
+   "WHIP": 2.0454545454545454,
+   "K9": 6.136363636363637
+  },
+  {
+   "name": "Clarence Kampen",
+   "G": 4,
+   "GS": 0,
+   "outs": 35,
+   "H": 11,
+   "R": 2,
+   "ER": 2,
+   "BB": 5,
+   "SO": 1,
+   "HR": 1,
+   "L": 1,
+   "W": 0,
+   "S": 0,
+   "BS": 0,
+   "IP": "11 2/3",
+   "ERA": 1.542857142857143,
+   "WHIP": 1.3714285714285714,
+   "K9": 0.7714285714285715
+  },
+  {
+   "name": "Woodrow Flowers",
+   "G": 4,
+   "GS": 0,
+   "outs": 16,
+   "H": 9,
+   "R": 6,
+   "ER": 4,
+   "BB": 3,
+   "SO": 2,
+   "HR": 0,
+   "W": 0,
+   "L": 0,
+   "S": 0,
+   "BS": 0,
+   "IP": "5 1/3",
+   "ERA": 6.75,
+   "WHIP": 2.25,
+   "K9": 3.375
+  },
+  {
+   "name": "Raymond Holt",
+   "G": 4,
+   "GS": 0,
+   "outs": 13,
+   "H": 3,
+   "R": 0,
+   "ER": 0,
+   "BB": 1,
+   "SO": 1,
+   "HR": 0,
+   "W": 1,
+   "S": 1,
+   "L": 0,
+   "BS": 0,
+   "IP": "4 1/3",
+   "ERA": 0.0,
+   "WHIP": 0.9230769230769231,
+   "K9": 2.076923076923077
+  },
+  {
+   "name": "Paul Olivas",
+   "G": 4,
+   "GS": 0,
+   "outs": 9,
+   "H": 4,
+   "R": 1,
+   "ER": 1,
+   "BB": 1,
+   "SO": 2,
+   "HR": 1,
+   "S": 1,
+   "W": 0,
+   "L": 0,
+   "BS": 0,
+   "IP": "3",
+   "ERA": 3.0,
+   "WHIP": 1.6666666666666667,
+   "K9": 6.0
+  },
+  {
+   "name": "Jesus Perrins",
+   "G": 3,
+   "GS": 0,
+   "outs": 9,
+   "H": 2,
+   "R": 0,
+   "ER": 0,
+   "BB": 0,
+   "SO": 2,
+   "HR": 0,
+   "S": 1,
+   "W": 0,
+   "L": 0,
+   "BS": 0,
+   "IP": "3",
+   "ERA": 0.0,
+   "WHIP": 0.6666666666666666,
+   "K9": 6.0
+  },
+  {
+   "name": "Heath Hill",
+   "G": 2,
+   "GS": 0,
+   "outs": 6,
+   "H": 2,
+   "R": 1,
+   "ER": 1,
+   "BB": 3,
+   "SO": 1,
+   "HR": 0,
+   "S": 1,
+   "W": 0,
+   "L": 0,
+   "BS": 0,
+   "IP": "2",
+   "ERA": 4.5,
+   "WHIP": 2.5,
+   "K9": 4.5
+  },
+  {
+   "name": "Lew Ramos",
+   "G": 1,
+   "GS": 0,
+   "outs": 5,
+   "H": 0,
+   "R": 0,
+   "ER": 0,
+   "BB": 0,
+   "SO": 0,
+   "HR": 0,
+   "W": 0,
+   "L": 0,
+   "S": 0,
+   "BS": 0,
+   "IP": "1 2/3",
+   "ERA": 0.0,
+   "WHIP": 0.0,
+   "K9": 0.0
+  }
+ ],
+ "pitching_season": [
+  {
+   "name": "Manuel Tarbox",
+   "G": 33,
+   "GS": 33,
+   "outs": 602,
+   "H": 221,
+   "R": 105,
+   "ER": 90,
+   "BB": 65,
+   "SO": 100,
+   "HR": 21,
+   "L": 7,
+   "W": 15,
+   "S": 0,
+   "BS": 0,
+   "IP": "200 2/3",
+   "ERA": 4.0365448504983386,
+   "WHIP": 1.4252491694352158,
+   "K9": 4.485049833887043
+  },
+  {
+   "name": "Tyree Forkin",
+   "G": 33,
+   "GS": 33,
+   "outs": 582,
+   "H": 209,
+   "R": 112,
+   "ER": 105,
+   "BB": 81,
+   "SO": 196,
+   "HR": 17,
+   "L": 13,
+   "W": 10,
+   "S": 0,
+   "BS": 0,
+   "IP": "194",
+   "ERA": 4.871134020618556,
+   "WHIP": 1.4948453608247423,
+   "K9": 9.092783505154639
+  },
+  {
+   "name": "Wendell Sanders",
+   "G": 32,
+   "GS": 32,
+   "outs": 524,
+   "H": 185,
+   "R": 91,
+   "ER": 82,
+   "BB": 65,
+   "SO": 86,
+   "HR": 14,
+   "W": 12,
+   "L": 7,
+   "S": 0,
+   "BS": 0,
+   "IP": "174 2/3",
+   "ERA": 4.2251908396946565,
+   "WHIP": 1.4312977099236641,
+   "K9": 4.431297709923665
+  },
+  {
+   "name": "Woodrow Flowers",
+   "G": 37,
+   "GS": 27,
+   "outs": 474,
+   "H": 205,
+   "R": 98,
+   "ER": 80,
+   "BB": 48,
+   "SO": 121,
+   "HR": 16,
+   "L": 9,
+   "W": 10,
+   "S": 1,
+   "BS": 0,
+   "IP": "158",
+   "ERA": 4.556962025316456,
+   "WHIP": 1.6012658227848102,
+   "K9": 6.8924050632911396
+  },
+  {
+   "name": "Raymond Holt",
+   "G": 43,
+   "GS": 20,
+   "outs": 400,
+   "H": 136,
+   "R": 82,
+   "ER": 69,
+   "BB": 45,
+   "SO": 88,
+   "HR": 14,
+   "W": 8,
+   "L": 11,
+   "BS": 2,
+   "S": 1,
+   "IP": "133 1/3",
+   "ERA": 4.6575,
+   "WHIP": 1.3575,
+   "K9": 5.94
+  },
+  {
+   "name": "Lew Ramos",
+   "G": 32,
+   "GS": 7,
+   "outs": 216,
+   "H": 68,
+   "R": 38,
+   "ER": 33,
+   "BB": 25,
+   "SO": 9,
+   "HR": 7,
+   "S": 5,
+   "L": 2,
+   "W": 1,
+   "BS": 0,
+   "IP": "72",
+   "ERA": 4.125,
+   "WHIP": 1.2916666666666667,
+   "K9": 1.125
+  },
+  {
+   "name": "Barbeque Hat",
+   "G": 41,
+   "GS": 3,
+   "outs": 182,
+   "H": 84,
+   "R": 41,
+   "ER": 36,
+   "BB": 15,
+   "SO": 50,
+   "HR": 10,
+   "BS": 5,
+   "L": 2,
+   "S": 3,
+   "W": 4,
+   "IP": "60 2/3",
+   "ERA": 5.34065934065934,
+   "WHIP": 1.6318681318681318,
+   "K9": 7.417582417582418
+  },
+  {
+   "name": "Oren McLaughin",
+   "G": 3,
+   "GS": 3,
+   "outs": 53,
+   "H": 22,
+   "R": 14,
+   "ER": 12,
+   "BB": 8,
+   "SO": 7,
+   "HR": 1,
+   "L": 2,
+   "W": 1,
+   "S": 0,
+   "BS": 0,
+   "IP": "17 2/3",
+   "ERA": 6.113207547169812,
+   "WHIP": 1.6981132075471699,
+   "K9": 3.5660377358490565
+  },
+  {
+   "name": "Alfonso Cradle",
+   "G": 48,
+   "GS": 2,
+   "outs": 220,
+   "H": 85,
+   "R": 57,
+   "ER": 53,
+   "BB": 34,
+   "SO": 26,
+   "HR": 13,
+   "S": 10,
+   "W": 7,
+   "L": 9,
+   "BS": 4,
+   "IP": "73 1/3",
+   "ERA": 6.504545454545455,
+   "WHIP": 1.6227272727272728,
+   "K9": 3.190909090909091
+  },
+  {
+   "name": "Jesus Perrins",
+   "G": 60,
+   "GS": 1,
+   "outs": 275,
+   "H": 94,
+   "R": 51,
+   "ER": 48,
+   "BB": 29,
+   "SO": 55,
+   "HR": 9,
+   "W": 12,
+   "L": 3,
+   "S": 6,
+   "BS": 3,
+   "IP": "91 2/3",
+   "ERA": 4.712727272727273,
+   "WHIP": 1.3418181818181818,
+   "K9": 5.4
+  },
+  {
+   "name": "Heath Hill",
+   "G": 8,
+   "GS": 1,
+   "outs": 35,
+   "H": 20,
+   "R": 13,
+   "ER": 11,
+   "BB": 8,
+   "SO": 7,
+   "HR": 0,
+   "L": 1,
+   "W": 1,
+   "S": 1,
+   "BS": 0,
+   "IP": "11 2/3",
+   "ERA": 8.485714285714286,
+   "WHIP": 2.4,
+   "K9": 5.4
+  },
+  {
+   "name": "Clarence Kampen",
+   "G": 61,
+   "GS": 0,
+   "outs": 394,
+   "H": 148,
+   "R": 55,
+   "ER": 54,
+   "BB": 43,
+   "SO": 68,
+   "HR": 7,
+   "S": 7,
+   "L": 4,
+   "W": 4,
+   "BS": 2,
+   "IP": "131 1/3",
+   "ERA": 3.700507614213198,
+   "WHIP": 1.4543147208121827,
+   "K9": 4.659898477157361
+  },
+  {
+   "name": "Paul Olivas",
+   "G": 61,
+   "GS": 0,
+   "outs": 223,
+   "H": 101,
+   "R": 57,
+   "ER": 55,
+   "BB": 37,
+   "SO": 65,
+   "HR": 16,
+   "BS": 5,
+   "S": 8,
+   "L": 2,
+   "W": 0,
+   "IP": "74 1/3",
+   "ERA": 6.6591928251121075,
+   "WHIP": 1.8565022421524664,
+   "K9": 7.869955156950673
+  },
+  {
+   "name": "Irv Tat",
+   "G": 30,
+   "GS": 0,
+   "outs": 172,
+   "H": 51,
+   "R": 24,
+   "ER": 22,
+   "BB": 28,
+   "SO": 39,
+   "HR": 5,
+   "W": 5,
+   "S": 4,
+   "BS": 1,
+   "L": 0,
+   "IP": "57 1/3",
+   "ERA": 3.453488372093023,
+   "WHIP": 1.377906976744186,
+   "K9": 6.122093023255814
+  }
+ ],
+ "leaders": {
+  "HR": {
+   "top": [
+    {
+     "rank": 1,
+     "name": "Sung Jinwoo",
+     "team": "San Francisco",
+     "value": 60
+    },
+    {
+     "rank": 2,
+     "name": "Zan Allen",
+     "team": "Omaha",
+     "value": 46
+    },
+    {
+     "rank": 3,
+     "name": "Jesse Ryder",
+     "team": "Auckland",
+     "value": 41
+    },
+    {
+     "rank": 3,
+     "name": "Wesley McNett",
+     "team": "Mahoning Valley",
+     "value": 41
+    },
+    {
+     "rank": 5,
+     "name": "Darryl Brittain",
+     "team": "Louisville",
+     "value": 40
+    },
+    {
+     "rank": 6,
+     "name": "John McWhorter",
+     "team": "Erie",
+     "value": 39
+    },
+    {
+     "rank": 6,
+     "name": "Mayday Montgomery",
+     "team": "Lake Elsinore",
+     "value": 39
+    },
+    {
+     "rank": 8,
+     "name": "Ason Unique",
+     "team": "Louisville",
+     "value": 38
+    },
+    {
+     "rank": 8,
+     "name": "Francis Marriott",
+     "team": "Louisville",
+     "value": 38
+    },
+    {
+     "rank": 10,
+     "name": "Tanka Jahari",
+     "team": "Richmond",
+     "value": 37
+    }
+   ],
+   "seals": [
+    {
+     "rank": 1,
+     "name": "Sung Jinwoo",
+     "team": "San Francisco",
+     "value": 60
+    }
+   ]
+  },
+  "RBI": {
+   "top": [
+    {
+     "rank": 1,
+     "name": "Sung Jinwoo",
+     "team": "San Francisco",
+     "value": 157
+    },
+    {
+     "rank": 2,
+     "name": "Sung Peralto",
+     "team": "Auckland",
+     "value": 135
+    },
+    {
+     "rank": 2,
+     "name": "Kelvin Herrmann",
+     "team": "Mahoning Valley",
+     "value": 135
+    },
+    {
+     "rank": 4,
+     "name": "Mayday Montgomery",
+     "team": "Lake Elsinore",
+     "value": 132
+    },
+    {
+     "rank": 5,
+     "name": "Jaime Hall",
+     "team": "Texas",
+     "value": 128
+    },
+    {
+     "rank": 6,
+     "name": "Wesley McNett",
+     "team": "Mahoning Valley",
+     "value": 124
+    },
+    {
+     "rank": 7,
+     "name": "Lucius Vorenus",
+     "team": "Casper",
+     "value": 122
+    },
+    {
+     "rank": 8,
+     "name": "Studley Do-Right",
+     "team": "Portland",
+     "value": 121
+    },
+    {
+     "rank": 9,
+     "name": "Tanka Jahari",
+     "team": "Richmond",
+     "value": 120
+    },
+    {
+     "rank": 10,
+     "name": "Ron Singer",
+     "team": "Altoona",
+     "value": 119
+    }
+   ],
+   "seals": [
+    {
+     "rank": 1,
+     "name": "Sung Jinwoo",
+     "team": "San Francisco",
+     "value": 157
+    }
+   ]
+  },
+  "AVG": {
+   "top": [
+    {
+     "rank": 1,
+     "name": "Vernon Millikin",
+     "team": "Rome",
+     "value": 0.3861066235864297
+    },
+    {
+     "rank": 2,
+     "name": "Lucius Vorenus",
+     "team": "Casper",
+     "value": 0.37464387464387466
+    },
+    {
+     "rank": 3,
+     "name": "Boyd Chester",
+     "team": "Mahoning Valley",
+     "value": 0.3696060037523452
+    },
+    {
+     "rank": 4,
+     "name": "Roberto Ennis",
+     "team": "Mahoning Valley",
+     "value": 0.3685152057245081
+    },
+    {
+     "rank": 5,
+     "name": "Kelvin Herrmann",
+     "team": "Mahoning Valley",
+     "value": 0.3514376996805112
+    },
+    {
+     "rank": 6,
+     "name": "Michael Garron",
+     "team": "Mahoning Valley",
+     "value": 0.3464163822525597
+    },
+    {
+     "rank": 7,
+     "name": "Scott Michlin",
+     "team": "Altoona",
+     "value": 0.34572490706319703
+    },
+    {
+     "rank": 8,
+     "name": "Jason Walker",
+     "team": "Dayton",
+     "value": 0.3454810495626822
+    },
+    {
+     "rank": 9,
+     "name": "Kendall Canada",
+     "team": "Texas",
+     "value": 0.34492350486787204
+    },
+    {
+     "rank": 10,
+     "name": "Brooks Hall",
+     "team": "Chesapeake",
+     "value": 0.3427299703264095
+    }
+   ],
+   "seals": []
+  },
+  "OPS": {
+   "top": [
+    {
+     "rank": 1,
+     "name": "Sung Jinwoo",
+     "team": "San Francisco",
+     "value": 1.0762331838565022
+    },
+    {
+     "rank": 2,
+     "name": "Zan Allen",
+     "team": "Omaha",
+     "value": 1.070188310100269
+    },
+    {
+     "rank": 3,
+     "name": "Lucius Vorenus",
+     "team": "Casper",
+     "value": 1.0300526860159889
+    },
+    {
+     "rank": 4,
+     "name": "Kelvin Herrmann",
+     "team": "Mahoning Valley",
+     "value": 1.0255947030711865
+    },
+    {
+     "rank": 5,
+     "name": "Damon Cerecedes",
+     "team": "Richmond",
+     "value": 1.0103178691554802
+    },
+    {
+     "rank": 6,
+     "name": "Vernon Millikin",
+     "team": "Rome",
+     "value": 0.9904470197129437
+    },
+    {
+     "rank": 7,
+     "name": "Ason Unique",
+     "team": "Louisville",
+     "value": 0.9827981594941069
+    },
+    {
+     "rank": 8,
+     "name": "Paul Triola",
+     "team": "Frisco",
+     "value": 0.974173443794178
+    },
+    {
+     "rank": 9,
+     "name": "Jesse Ryder",
+     "team": "Auckland",
+     "value": 0.9555493469302228
+    },
+    {
+     "rank": 10,
+     "name": "Ed Peeples",
+     "team": "Wisconsin",
+     "value": 0.9508511148405658
+    }
+   ],
+   "seals": [
+    {
+     "rank": 1,
+     "name": "Sung Jinwoo",
+     "team": "San Francisco",
+     "value": 1.0762331838565022
+    }
+   ]
+  },
+  "SB": {
+   "top": [
+    {
+     "rank": 1,
+     "name": "Burton Guster",
+     "team": "San Francisco",
+     "value": 80
+    },
+    {
+     "rank": 2,
+     "name": "Alfonso Nieland",
+     "team": "Edmonton",
+     "value": 72
+    },
+    {
+     "rank": 3,
+     "name": "Flash Funk",
+     "team": "Rocket City",
+     "value": 71
+    },
+    {
+     "rank": 4,
+     "name": "Chad Darensbourg",
+     "team": "Edmonton",
+     "value": 54
+    },
+    {
+     "rank": 5,
+     "name": "Dawson Blue",
+     "team": "Midland",
+     "value": 46
+    },
+    {
+     "rank": 6,
+     "name": "Michael Sirin",
+     "team": "San Francisco",
+     "value": 37
+    },
+    {
+     "rank": 7,
+     "name": "Justin Because",
+     "team": "Rocket City",
+     "value": 36
+    },
+    {
+     "rank": 8,
+     "name": "John Selleck",
+     "team": "Midland",
+     "value": 35
+    },
+    {
+     "rank": 9,
+     "name": "Ron McDonald",
+     "team": "Norwich",
+     "value": 33
+    },
+    {
+     "rank": 10,
+     "name": "Julius Brattain",
+     "team": "Norwich",
+     "value": 32
+    }
+   ],
+   "seals": [
+    {
+     "rank": 1,
+     "name": "Burton Guster",
+     "team": "San Francisco",
+     "value": 80
+    },
+    {
+     "rank": 6,
+     "name": "Michael Sirin",
+     "team": "San Francisco",
+     "value": 37
+    },
+    {
+     "rank": 21,
+     "name": "Joe McNiell",
+     "team": "San Francisco",
+     "value": 21
+    }
+   ]
+  },
+  "W": {
+   "top": [
+    {
+     "rank": 1,
+     "name": "Benji McCollum",
+     "team": "Richmond",
+     "value": 21
+    },
+    {
+     "rank": 2,
+     "name": "Bray Wyatt",
+     "team": "Oklahoma City",
+     "value": 18
+    },
+    {
+     "rank": 2,
+     "name": "Carmen SanDiego",
+     "team": "Portland",
+     "value": 18
+    },
+    {
+     "rank": 4,
+     "name": "Keagan Rothrock",
+     "team": "Midland",
+     "value": 17
+    },
+    {
+     "rank": 4,
+     "name": "Dave Bussell",
+     "team": "Frisco",
+     "value": 17
+    },
+    {
+     "rank": 4,
+     "name": "Kenneth Tirone",
+     "team": "Peoria",
+     "value": 17
+    },
+    {
+     "rank": 4,
+     "name": "Morris Buttermaker",
+     "team": "Casper",
+     "value": 17
+    },
+    {
+     "rank": 8,
+     "name": "Sucre Wolodarsky",
+     "team": "Chesapeake",
+     "value": 16
+    },
+    {
+     "rank": 8,
+     "name": "Terrell Alexender",
+     "team": "Altoona",
+     "value": 16
+    },
+    {
+     "rank": 8,
+     "name": "Don Nimmons",
+     "team": "Texas",
+     "value": 16
+    }
+   ],
+   "seals": [
+    {
+     "rank": 12,
+     "name": "Manuel Tarbox",
+     "team": "San Francisco",
+     "value": 15
+    }
+   ]
+  },
+  "ERA": {
+   "top": [
+    {
+     "rank": 1,
+     "name": "Jim Davenport",
+     "team": "Altoona",
+     "value": 2.7613636363636362
+    },
+    {
+     "rank": 2,
+     "name": "Jack Quinn",
+     "team": "Maine",
+     "value": 3.0422535211267605
+    },
+    {
+     "rank": 3,
+     "name": "Bray Wyatt",
+     "team": "Oklahoma City",
+     "value": 3.1387054161162484
+    },
+    {
+     "rank": 4,
+     "name": "Rene Humphreys",
+     "team": "Erie",
+     "value": 3.145234493192133
+    },
+    {
+     "rank": 5,
+     "name": "Benji McCollum",
+     "team": "Richmond",
+     "value": 3.1683673469387754
+    },
+    {
+     "rank": 6,
+     "name": "Alton Morales",
+     "team": "Richmond",
+     "value": 3.2097902097902096
+    },
+    {
+     "rank": 7,
+     "name": "Kenneth Tirone",
+     "team": "Peoria",
+     "value": 3.256029684601113
+    },
+    {
+     "rank": 8,
+     "name": "Carmen SanDiego",
+     "team": "Portland",
+     "value": 3.2633093525179855
+    },
+    {
+     "rank": 9,
+     "name": "Vis Telimus",
+     "team": "Edmonton",
+     "value": 3.304195804195804
+    },
+    {
+     "rank": 10,
+     "name": "Forrest Fenn",
+     "team": "Las Vegas",
+     "value": 3.4040114613180514
+    }
+   ],
+   "seals": [
+    {
+     "rank": 23,
+     "name": "Manuel Tarbox",
+     "team": "San Francisco",
+     "value": 4.0365448504983386
+    }
+   ]
+  },
+  "SO": {
+   "top": [
+    {
+     "rank": 1,
+     "name": "Forrest Fenn",
+     "team": "Las Vegas",
+     "value": 255
+    },
+    {
+     "rank": 2,
+     "name": "Benji McCollum",
+     "team": "Richmond",
+     "value": 218
+    },
+    {
+     "rank": 3,
+     "name": "Tyree Forkin",
+     "team": "San Francisco",
+     "value": 196
+    },
+    {
+     "rank": 4,
+     "name": "Lance Graham",
+     "team": "Dayton",
+     "value": 182
+    },
+    {
+     "rank": 5,
+     "name": "Doc Holliday",
+     "team": "Rome",
+     "value": 167
+    },
+    {
+     "rank": 6,
+     "name": "Joe Bianchi",
+     "team": "Las Vegas",
+     "value": 161
+    },
+    {
+     "rank": 7,
+     "name": "William Shakespeare",
+     "team": "Sugar Land",
+     "value": 160
+    },
+    {
+     "rank": 8,
+     "name": "Terrell Alexender",
+     "team": "Altoona",
+     "value": 159
+    },
+    {
+     "rank": 8,
+     "name": "Dave Bussell",
+     "team": "Frisco",
+     "value": 159
+    },
+    {
+     "rank": 10,
+     "name": "Don Nimmons",
+     "team": "Texas",
+     "value": 158
+    }
+   ],
+   "seals": [
+    {
+     "rank": 3,
+     "name": "Tyree Forkin",
+     "team": "San Francisco",
+     "value": 196
+    }
+   ]
+  },
+  "S": {
+   "top": [
+    {
+     "rank": 1,
+     "name": "Jerry Sheekey",
+     "team": "Altoona",
+     "value": 42
+    },
+    {
+     "rank": 2,
+     "name": "Oscar Craigen",
+     "team": "Dayton",
+     "value": 36
+    },
+    {
+     "rank": 2,
+     "name": "Cedric Corns",
+     "team": "Wisconsin",
+     "value": 36
+    },
+    {
+     "rank": 4,
+     "name": "Stewie Griffin",
+     "team": "Midland",
+     "value": 34
+    },
+    {
+     "rank": 5,
+     "name": "Eddie Burns",
+     "team": "Erie",
+     "value": 33
+    },
+    {
+     "rank": 6,
+     "name": "Harvey Rocher",
+     "team": "Rocket City",
+     "value": 32
+    },
+    {
+     "rank": 7,
+     "name": "Jean-Yves Roy",
+     "team": "Maine",
+     "value": 30
+    },
+    {
+     "rank": 8,
+     "name": "Kent Echols",
+     "team": "Rome",
+     "value": 25
+    },
+    {
+     "rank": 8,
+     "name": "Dexter Bluth",
+     "team": "Chesapeake",
+     "value": 25
+    },
+    {
+     "rank": 10,
+     "name": "John Ramsey",
+     "team": "Norwich",
+     "value": 24
+    }
+   ],
+   "seals": [
+    {
+     "rank": 19,
+     "name": "Alfonso Cradle",
+     "team": "San Francisco",
+     "value": 10
+    }
+   ]
+  }
+ },
+ "notables": [
+  "Joe McNiell went 4-for-4 on October 1 vs Erie",
+  "Burton Guster went 4-for-5 on October 9 vs Sugar Land"
+ ],
+ "best_start": {
+  "date": "2145-10-11",
+  "date_str": "October 11",
+  "home": false,
+  "opp": "Lake Elsinore",
+  "opp_label": "@ Lake Elsinore",
+  "score": "14-0",
+  "R": 14,
+  "RA": 0,
+  "H": 15,
+  "won": true,
+  "result": "W",
+  "innings": 9,
+  "potg": "Tyree Forkin",
+  "potg_is_seal": true,
+  "starter": "Tyree Forkin",
+  "starter_line": {
+   "outs": 27,
+   "H": 4,
+   "R": 0,
+   "ER": 0,
+   "BB": 1,
+   "SO": 8,
+   "HR": 0
+  },
+  "starter_ip": "9",
+  "game_score": 86,
+  "decisions": {
+   "W": "Tyree Forkin",
+   "L": "Ralph Bisaillon (LE)"
+  },
+  "seal_hr": [
+   "Sung Jinwoo"
+  ],
+  "att": 44410
+ },
+ "n_games_league": 2430,
+ "n_games_new_league": 89
+}

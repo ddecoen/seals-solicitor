@@ -1,0 +1,289 @@
+{
+  "issue_no": 12,
+  "motto": "All the Seals news fit to print",
+  "kicker": "2146 Season Preview",
+  "headline": "The Ace Is Here",
+  "dek": "The Seals got their front-line starter: Bray Wyatt, acquired from Oklahoma City for Wendell Sanders, Fred Klase and a first-round pick. With Wyatt at the top of the rotation and Tormund Giantsbane and Frank Prater in the lineup every day, this is the most complete Seals team in years.",
+  "byline": "By the Solicitor Seals desk",
+  "skip_games": true,
+  "stat_strip": [
+    [
+      "3.14",
+      "Wyatt's 2145 ERA"
+    ],
+    [
+      "252",
+      "Wyatt's 2145 innings"
+    ],
+    [
+      "499",
+      "Jinwoo career home runs"
+    ],
+    [
+      "~90",
+      "Solicitor projection, wins"
+    ]
+  ],
+  "lead": [
+    "Two issues ago the Solicitor wrote that the Seals were one big move away. On Friday they made it. San Francisco sent right-hander Wendell Sanders, shortstop prospect Fred Klase and its 2147 first-round pick to Oklahoma City for Bray Wyatt, one of the best starting pitchers in MLBC.",
+    "\"Sung deserves another ring, and you don't get many chances at a pitcher like Bray,\" the Seals' general manager said. \"We kept Tormund, Frank and Oren, and we added a No. 1. That's the deal we wanted from the start.\""
+  ],
+  "sections": [
+    {
+      "label": "The trade",
+      "heading": "Why Wyatt, and why now",
+      "paragraphs": [
+        "Wyatt went 18-11 with a 3.14 ERA for Oklahoma City in 2145, third-best in MLBC, and threw 252 1/3 innings over 35 starts. No Seal threw more than 200 2/3. He is 33 and has two years left on his contract, and Oklahoma City has already covered his 2146 salary.",
+        "He also fits the way the Seals have built their staff. Scouts have him getting ground balls on about three of every four balls in play, the highest rate in the rotation, and he rarely walks anyone.",
+        "The Seals passed on Wyatt at the 2145 deadline because Oklahoma City wanted Giantsbane in the deal. This time Giantsbane stayed. The price was Sanders, who went 12-7 with a 4.23 ERA last year; Klase, a 19-year-old shortstop in Double-A; and the No. 12 pick in the 2147 draft.",
+        "\"Wendell did a lot for us and we wish him the best,\" the GM said. \"Fred's going to be a good player. But our window is now and next year, and Bray makes us better in both.\""
+      ]
+    },
+    {
+      "label": "The rotation",
+      "heading": "Wyatt, McLaughin, Tarbox, Forkin, Hill",
+      "paragraphs": [
+        "Wyatt opens the season as the No. 1 starter, and the Seals are putting **Oren McLaughin**, 23, right behind him in his first full season. **Manuel Tarbox** (15-7, 4.04) pitches third and **Tyree Forkin**, who finished third in MLBC with 196 strikeouts and ended last season with 17 scoreless innings, pitches fourth. Heath Hill, 25, takes the fifth spot. \"Oren earned that spot,\" the GM said. \"We're not easing him in. We think he's a top-of-the-rotation guy, and we're going to treat him like one.\"",
+        "It is also a rotation built for ground balls. Wyatt, Hill, Tarbox and Forkin all project to keep more than 60% of balls in play on the ground, with Wyatt at about 75%. That puts a lot of balls in front of Burton Guster and Joe Flynn."
+      ],
+      "table": {
+        "headers": [
+          "Starter, in order",
+          "Age",
+          "2145",
+          "IP",
+          "ERA",
+          "K"
+        ],
+        "aligns": [
+          "left",
+          "right",
+          "left",
+          "right",
+          "right",
+          "right"
+        ],
+        "rows": [
+          [
+            "**Bray Wyatt**",
+            "33",
+            "18-11 (OKC)",
+            "252 1/3",
+            "3.14",
+            "97"
+          ],
+          [
+            "Oren McLaughin",
+            "23",
+            "1-2",
+            "17 2/3",
+            "6.11",
+            "7"
+          ],
+          [
+            "Manuel Tarbox",
+            "25",
+            "15-7",
+            "200 2/3",
+            "4.04",
+            "100"
+          ],
+          [
+            "Tyree Forkin",
+            "27",
+            "10-13",
+            "194",
+            "4.87",
+            "196"
+          ],
+          [
+            "Heath Hill",
+            "25",
+            "1-1",
+            "11 2/3",
+            "8.49",
+            "7"
+          ]
+        ],
+        "tints": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "McLaughin and Hill pitched only a few weeks in the majors in 2145."
+      }
+    },
+    {
+      "label": "The bullpen",
+      "heading": "Rebuilt, and still the question",
+      "paragraphs": [
+        "Six relievers and swingmen from last year are gone: Woodrow Flowers retired, Raymond Holt signed with Rome, Alfonso Cradle with Texas, Jesus Perrins with Casper and Lew Ramos with Omaha, and Barbeque Hat is unsigned.",
+        "**Clarence Kampen** (3.70 ERA in 131 1/3 innings) is the closer. Behind him are Paul Olivas and three newcomers: **Rory Kelly**, 33, who had a 4.68 ERA in 105 2/3 innings with Norwich and Dayton; **Greg Blackman**, 30, who misses bats but walks too many hitters; and **Bill Cooper**, 30, a ground-ball right-hander. And **Irv Tat**, 35, is healthy and ready for Opening Day. He went 5-0 with a 3.45 ERA and four saves in 57 1/3 innings last year, the best ERA of any Seals reliever who returns.",
+        "Wyatt helps here too. A starter who goes deep into games takes innings away from the bullpen, and Wyatt has thrown more than 250 of them."
+      ]
+    },
+    {
+      "label": "The lineup",
+      "heading": "Prater behind the plate, Giantsbane at third",
+      "paragraphs": [
+        "**Sung Jinwoo** is 32 and coming off 60 home runs. His first home run of the season will be No. 500 and will give him the franchise record outright.",
+        "The biggest change around him is that **Tormund Giantsbane** and **Frank Prater** are in the opening-day lineup. Against right-handers, Giantsbane plays third base and bats fifth, and Prater is the starting catcher and bats sixth. Scouts project both as 40-homer hitters.",
+        "The infield shifts around them. Burton Guster moves to shortstop and leads off, Joe Flynn moves to second base, and Larry June plays first, with Jinwoo at designated hitter. The outfield has two new faces: **Dennis Torres**, 28, who signed for three years, gets on base and runs well, bats second and plays left. **Joel Lasch**, 34, who signed for one year after 155 games with Sugar Land, plays right and bats ninth. Scouts think there is more power in his bat than the 10 home runs he hit last year. Michael Sirin stays in center. Against left-handers, the nine stay the same and only the order changes: Sirin, a right-handed hitter, moves up to second, and the left-handed-hitting Torres drops to eighth.",
+        "Frank Craig, Scott Hearn, Roberto Larimore, Joe McNiell and Antonio Rice make up the bench, which gives the Seals two backup catchers, a switch-hitting third baseman and two outfielders. Bill Sprecher and Bryant Aly are off the major league roster."
+      ],
+      "table": {
+        "headers": [
+          "Vs. RHP (vs. LHP)",
+          "Pos",
+          "Age",
+          "2145 AVG/OBP/SLG",
+          "HR"
+        ],
+        "aligns": [
+          "left",
+          "left",
+          "right",
+          "right",
+          "right"
+        ],
+        "rows": [
+          [
+            "1. Burton Guster",
+            "SS",
+            "25",
+            ".321/.381/.474",
+            "18"
+          ],
+          [
+            "2. Dennis Torres (8th)",
+            "LF",
+            "28",
+            ".274/.394/.397",
+            "4"
+          ],
+          [
+            "3. **Sung Jinwoo**",
+            "DH",
+            "32",
+            ".300/.410/.667",
+            "60"
+          ],
+          [
+            "4. Larry June",
+            "1B",
+            "25",
+            ".260/.342/.469",
+            "28"
+          ],
+          [
+            "5. Tormund Giantsbane",
+            "3B",
+            "22",
+            ".267/.342/.476",
+            "6"
+          ],
+          [
+            "6. Frank Prater",
+            "C",
+            "23",
+            ".184/.262/.395",
+            "2"
+          ],
+          [
+            "7. Joe Flynn",
+            "2B",
+            "31",
+            ".304/.369/.507",
+            "27"
+          ],
+          [
+            "8. Michael Sirin (2nd)",
+            "CF",
+            "25",
+            ".294/.375/.469",
+            "22"
+          ],
+          [
+            "9. Joel Lasch",
+            "RF",
+            "34",
+            ".248/.312/.383",
+            "10"
+          ]
+        ],
+        "tints": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "note": "Torres' 2145 line is with Rocket City and Lasch's with Sugar Land. Giantsbane played 30 games and Prater 10. Bench: Craig, Hearn, Larimore, McNiell, Rice."
+      }
+    },
+    {
+      "label": "The projection",
+      "heading": "About 90 wins, with room to climb",
+      "paragraphs": [
+        "The Seals won 90 games last year, but their run differential (+44) pointed to about 85. The difference was a 33-15 record in one-run games, and that is hard to repeat. So the Solicitor started from 85.",
+        "From there, the additions are real. Swapping Sanders for Wyatt is worth about three wins: roughly 20 fewer runs allowed in the innings Sanders pitched, and another 75 or so innings that no longer go to the bullpen. Full seasons from Giantsbane and Prater, in at-bats that went to Sprecher and Aly last year, are worth another three to five wins if they hit anywhere near what scouts expect.",
+        "Take away a little for Jinwoo coming back to earth from 60 homers and a bullpen with new pieces, and the Solicitor lands at about 90 wins. If the kids hit like their scouting reports, it could be the mid-90s. That would put the Seals right with Lake Elsinore, which won the RL West by three games last year."
+      ],
+      "table": {
+        "headers": [
+          "Starting point and changes",
+          "Wins"
+        ],
+        "aligns": [
+          "left",
+          "right"
+        ],
+        "rows": [
+          [
+            "2145 run-differential record",
+            "85"
+          ],
+          [
+            "Wyatt in, Sanders out",
+            "+3"
+          ],
+          [
+            "Full seasons from Giantsbane and Prater",
+            "+3 to +5"
+          ],
+          [
+            "Jinwoo regression, new bullpen",
+            "-1 to -2"
+          ],
+          [
+            "**2146 projection**",
+            "**about 90**"
+          ]
+        ],
+        "tints": [
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "note": "A rough estimate using 10 runs per win. It does not try to project other teams' offseason moves."
+      }
+    },
+    {
+      "label": "The future",
+      "heading": "The window is open",
+      "paragraphs": [
+        "The Seals have now traded their 2146 and 2147 first-round picks, for Giantsbane and Wyatt. They still have the No. 1 overall pick in 2148. Their core of Giantsbane, Prater and McLaughin (22 and 23) and Guster, Sirin, June and Tarbox (all 25) is signed up for the run, and Jinwoo is under contract for four more years.",
+        "\"Last year we were good enough to be close,\" the GM said. \"This year I think we're good enough to win it. Now we've got to go do it.\""
+      ]
+    }
+  ],
+  "footer": "2146 season preview. 2145 figures are counted from MLBC box scores; the roster is from the league file after free agency, plus the Wyatt trade. The Solicitor returns after the first sim of 2146."
+}

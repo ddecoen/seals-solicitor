@@ -1,0 +1,144 @@
+{
+  "issue_no": 7,
+  "motto": "All the Seals news fit to print",
+  "kicker": "Seals Beat",
+  "headline": "56 and Counting: Jinwoo's Last Two Weeks",
+  "dek": "The Seals went 5-5 and are 8.5 games out with 11 to play. Sung Jinwoo hit four more home runs. He is three from a career high, four from 60 and five from 500 and the franchise career record.",
+  "byline": "By the Solicitor Seals desk",
+  "games_heading": "The sim, game by game",
+  "stat_strip": [
+    [
+      "56",
+      "Jinwoo home runs"
+    ],
+    [
+      "495",
+      "Career home runs"
+    ],
+    [
+      "11",
+      "Games left"
+    ],
+    [
+      "5",
+      "Home runs from 500"
+    ]
+  ],
+  "lead": [
+    "The playoff race is effectively over. The Seals lost five straight in the middle of this sim, including 19-5 and 12-2 at home against Sugar Land, and fell 8.5 games behind Lake Elsinore. They are not mathematically eliminated, but any combination of two Lake Elsinore wins and Seals losses would end the division race, and the same goes for Erie in the wild-card race.",
+    "What is left is Sung Jinwoo. He homered four times in 10 games and has 56 this season, 13 more than anyone else in MLBC. He needs three for a new career high, four for 60 and five for 500.",
+    "\"The standings are what they are,\" the Seals' general manager said. \"But I'd tell anybody in the Bay to keep watching. You don't get to see a season like this very often, and I want it in the record books with a Seals cap on.\""
+  ],
+  "sections": [
+    {
+      "label": "The chase",
+      "heading": "Three to 59, four to 60, five to 500",
+      "paragraphs": [
+        "**Sung Jinwoo** went 10-for-34 with four home runs and 13 RBI this sim. He homered in the first two games at Dayton and drove in five in the 13-7 win on Sept. 21, homered again against Rome on Sept. 25, and hit his 56th in the 5-1 win at Erie on Sept. 29.",
+        "He is hitting .302/.406/.670 and leads MLBC in home runs, RBI (145) and OPS (1.076, four points ahead of Omaha's Zan Allen). His career high is 58, set in 2143.",
+        "The four homers also put him at 495 for his career, all with the Seals. David Rose holds the franchise career record with 499. Jinwoo needs four to tie him and five to pass him, and the fifth would be his 500th.",
+        "He has 11 games left. Based on how often he has homered this season and over his career, the Solicitor puts his chances at:"
+      ],
+      "table": {
+        "headers": [
+          "Milestone",
+          "Needs",
+          "Chance this season"
+        ],
+        "aligns": [
+          "left",
+          "right",
+          "right"
+        ],
+        "rows": [
+          [
+            "Tie his career high (58)",
+            "2",
+            "84% to 93%"
+          ],
+          [
+            "New career high (59)",
+            "3",
+            "63% to 81%"
+          ],
+          [
+            "**60 home runs**",
+            "**4**",
+            "**40% to 62%**"
+          ],
+          [
+            "Tie David Rose's franchise record (499)",
+            "4",
+            "40% to 62%"
+          ],
+          [
+            "**500 career home runs and the franchise record**",
+            "**5**",
+            "**21% to 42%**"
+          ],
+          [
+            "Break the Seals' single-season record (64)",
+            "9",
+            "under 1% to 2%"
+          ]
+        ],
+        "tints": [
+          false,
+          false,
+          true,
+          false,
+          true,
+          false
+        ],
+        "note": "The low end assumes he homers at his career rate (495 in 6,118 at-bats), the high end at his 2145 rate (56 in 524). Two weeks ago, with 21 games to play, his chances at 500 were 29% to 40%."
+      },
+      "after": [
+        "His 60th of the season would also tie Rose, and that is close to a coin flip. Five more for 500 is the long shot, but he hit 11 in 16 games earlier this month. The Seals' single-season record of 64 would take nine home runs in 11 games, which even this version of Jinwoo is unlikely to manage.",
+        "All 11 games are on the road: one more at Erie, three at Rome, two more at Erie, two at Sugar Land and the last three at Lake Elsinore. If 500 does not come this year, it comes next year, in a Seals uniform. The team still intends to sign him to an extension after the season."
+      ]
+    },
+    {
+      "label": "The sim",
+      "heading": "Five straight losses, then three straight wins",
+      "paragraphs": [
+        "The sim started well. The Seals won the first two at Dayton, 13-7 behind home runs from Jinwoo, Burton Guster and Joe Flynn, and 8-7 in 10 innings, with Larry June the Player of the Game. Then they lost five in a row and were outscored 57-15.",
+        "The low point came at home against Sugar Land. Manuel Tarbox gave up seven earned runs and got only seven outs in a 19-5 loss on Sept. 26, and the Seals lost 12-2 the next night. Paul Olivas allowed eight earned runs and three home runs in 6 1/3 innings of relief this sim, and Barbeque Hat allowed seven in three innings.",
+        "The rotation ended the sim on a high note. **Oren McLaughin**, who had given up six runs in three innings at Dayton on Sept. 23, pitched a complete game to beat Sugar Land 5-4 on Sept. 28, the first win of his major league career. Wendell Sanders followed with eight innings and one earned run at Erie, and **Tyree Forkin** threw eight innings of three-hit ball the next night, a 4-1 win."
+      ],
+      "insert": "pitching"
+    },
+    {
+      "label": "The future",
+      "heading": "What to take into 2146",
+      "paragraphs": [
+        "\"Oren going nine was the best thing that happened to us this week, and it isn't close,\" the GM said. \"He got hit around in Dayton, came back five days later and finished the game. That's what we want to see from a rookie.\"",
+        "Guster hit three home runs and stole four bases and leads MLBC with 75, four ahead of Rocket City's Flash Funk. Flynn had 12 hits and seven walks in 10 games. Tormund Giantsbane homered twice but struck out 10 times in 31 at-bats, the kind of month a young hitter has before his first full season."
+      ],
+      "insert": "batting"
+    },
+    {
+      "label": "The race",
+      "heading": "Two from elimination",
+      "paragraphs": [
+        "The Seals are 82-69 and Lake Elsinore is 92-62. Erie (92-65) holds the wild card. The Seals have outscored their opponents by only five runs this season, and their record is about six wins better than their run differential suggests, largely because they are 30-14 in one-run games."
+      ],
+      "insert": "standings"
+    },
+    {
+      "label": "Seals among the MLBC leaders",
+      "heading": "A Triple Crown in two of three",
+      "paragraphs": [
+        "Jinwoo leads MLBC in home runs, RBI and OPS but is not among the top five in batting average, so the Triple Crown is not in play. Guster leads in stolen bases and Forkin is fourth in strikeouts with 179."
+      ],
+      "insert": "leaders"
+    },
+    {
+      "label": "Up next",
+      "heading": "Erie, then Rome",
+      "paragraphs": [
+        "The Seals finish their series at Erie, then go to Rome for three. The next issue follows the next sim."
+      ]
+    }
+  ],
+  "footer": "Milestone chances come from simulating Jinwoo's remaining at-bats at his career and 2145 home run rates. The Solicitor is published after every sim."
+}

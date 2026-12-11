@@ -1,0 +1,84 @@
+{
+  "issue_no": 6,
+  "motto": "All the Seals news fit to print",
+  "kicker": "Seals Beat",
+  "headline": "The Season Slips Away. Jinwoo Is Chasing History.",
+  "dek": "The Seals went 3-13 over the last two sims and are seven games out with 21 to play. Sung Jinwoo hit 11 home runs in those 16 games and is nine away from 500 for his career and the franchise record.",
+  "byline": "By the Solicitor Seals desk",
+  "games_heading": "Two sims, game by game",
+  "stat_strip": [["3-13", "Last two sims"], ["7.0", "Runs allowed per game"], ["52", "Jinwoo home runs"], ["9", "Home runs from 500"]],
+  "lead": [
+    "Three weeks ago the Seals had a better winning percentage than Lake Elsinore. Then they lost 13 of 16, including nine of their last 10, and they now trail Lake Elsinore by seven games and Erie by 8.5 for the wild card. The Solicitor's projection gives them about a 2% chance of making the playoffs.",
+    "\"We're not going to pretend about where we are,\" the Seals' general manager said. \"But every night Sung steps in the box, you have to watch.\""
+  ],
+  "sections": [
+    {
+      "label": "The chase",
+      "heading": "Nine home runs from 500, and from David Rose",
+      "paragraphs": [
+        "**Sung Jinwoo** hit .397 with 11 home runs and 23 RBI in the 16 games, including two home runs in a game three times. He has 52 home runs this season, 11 more than anyone else in MLBC, and leads the league with 132 RBI.",
+        "Those homers put him at 491 for his career, every one of them in a Seals uniform. The franchise record belongs to David Rose, with 499. Jinwoo needs eight to tie Rose and nine to pass him, and the ninth would also be his 500th.",
+        "He has 21 games left. Based on how often he has homered this season and over his career, the Solicitor puts his chances at:"
+      ],
+      "table": {
+        "headers": ["Milestone", "Needs", "Chance this season"],
+        "aligns": ["left", "right", "right"],
+        "rows": [
+          ["Tie his career high (58, in 2143)", "6", "73% to 82%"],
+          ["New career high (59)", "7", "58% to 69%"],
+          ["Tie David Rose's franchise record (499)", "8", "42% to 55%"],
+          ["**500 career home runs and the franchise record**", "**9**", "**29% to 40%**"]
+        ],
+        "tints": [false, false, false, true],
+        "note": "The low end assumes he homers at his career rate, the high end at his 2145 rate. The MLBC single-season record, 70 by Scranton's Messiah Johnson in 2038, is out of reach."
+      },
+      "after": [
+        "If it does not happen this year, it will happen in a Seals uniform. The team intends to sign Jinwoo to an extension after the season."
+      ]
+    },
+    {
+      "label": "The slide",
+      "heading": "Seven runs a game",
+      "paragraphs": [
+        "The Seals allowed 112 runs in 16 games. Tyree Forkin had an 8.03 ERA over four starts, Wendell Sanders lasted 9 1/3 innings across three starts, and Alfonso Cradle allowed eight runs in 1 2/3 innings of relief.",
+        "The close games went the other way, too. The Seals were 1-4 in one-run games and lost both extra-inning games, 11-9 to Auckland and 7-6 to Norwich. Jinwoo homered in eight of the 16 games, and the Seals went 2-6 in them.",
+        "There were two bright spots on the mound. **Manuel Tarbox** threw a seven-hit shutout at Peoria on Sept. 16, the Seals' only win in their last 10 games. And Clarence Kampen allowed two earned runs in 17 2/3 innings of relief with 17 strikeouts."
+      ],
+      "insert": "pitching"
+    },
+    {
+      "label": "The race",
+      "heading": "About 2%",
+      "paragraphs": [
+        "The Seals are 77-64. Lake Elsinore (88-61) leads the RL West by seven games, and Erie (89-59) holds the wild card by 8.5. In 20,000 simulations of the remaining schedule, the Seals reach the playoffs about 2% of the time."
+      ],
+      "insert": "standings"
+    },
+    {
+      "label": "The future",
+      "heading": "McLaughin debuts, Giantsbane keeps hitting",
+      "paragraphs": [
+        "**Oren McLaughin**, the No. 5 prospect in MLBC, made his major league debut on Sept. 17 at Peoria and allowed two runs in 5 2/3 innings. He took the loss, 4-2. Jinwoo's two solo home runs were the Seals' only runs.",
+        "Tormund Giantsbane, in his first full month at third base, hit .340 with four home runs and 14 RBI. Joe Flynn hit .364 and Michael Sirin .365.",
+        "For a team built around 2147, those are the numbers worth keeping."
+      ],
+      "insert": "batting"
+    },
+    {
+      "label": "Seals among the MLBC leaders",
+      "heading": "Jinwoo leads in home runs and RBI",
+      "paragraphs": [
+        "Jinwoo is second in OPS, five points behind Omaha's Zan Allen. Burton Guster leads MLBC with 71 stolen bases, five ahead of Rocket City's Flash Funk, and Forkin is third in strikeouts."
+      ],
+      "insert": "leaders"
+    },
+    {
+      "label": "Up next",
+      "heading": "Three at Dayton",
+      "paragraphs": [
+        "The Seals play three at Dayton, then come home for Rome and Sugar Land. The season ends with three games at Lake Elsinore."
+      ]
+    }
+  ],
+  "footer": "This issue covers sims 16 and 17. Milestone chances come from simulating Jinwoo's remaining at-bats at his career and 2145 home run rates. The Solicitor is published after every sim."
+}

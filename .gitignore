@@ -1,1 +1,4 @@
 __pycache__/
+.DS_Store
+issues/*/mlbcSeason/
+issues/*/mlbc.sea

@@ -1,0 +1,89 @@
+{
+  "issue_no": 8,
+  "motto": "All the Seals news fit to print",
+  "kicker": "Season Finale",
+  "headline": "Sixty. And a Tie With David Rose.",
+  "dek": "Sung Jinwoo homered in four straight games to finish with 60, a career high, and 499 for his career, even with Rose for the franchise record. The Seals won their last five, swept Lake Elsinore on the final weekend and finished 90-72.",
+  "byline": "By the Solicitor Seals desk",
+  "games_heading": "The final sim, game by game",
+  "stat_strip": [["60", "Jinwoo home runs"], ["499", "Career, tied for the Seals record"], ["8-3", "Final sim"], ["90-72", "Final record"]],
+  "lead": [
+    "Two weeks ago Sung Jinwoo had 56 home runs and the Solicitor gave him roughly even odds to reach 60. He went six games without one to start the final sim. Then he homered on Oct. 8, Oct. 9, Oct. 10 and Oct. 11, and the last of them, a two-run shot in the eighth inning at Lake Elsinore, was No. 60.",
+    "It was his career high, two more than the 58 he hit in 2143, and it was also No. 499 of his career, tying David Rose for the most home runs in Seals history. He went homerless in the finale, so No. 500, and the record outright, will have to wait for 2146.",
+    "\"Sixty is sixty,\" the Seals' general manager said. \"Doing it in a pennant race would have been better, but the way he finished, four in four days, in the last week of the season, that's a guy who wanted it. And 500 is going to happen in a Seals uniform. That part was never in question.\""
+  ],
+  "sections": [
+    {
+      "label": "The chase",
+      "heading": "Four games, four home runs",
+      "paragraphs": [
+        "**No. 57**, Oct. 8 at Sugar Land: a two-run homer in the first inning off Leo Boisse, the start of a 16-3 win in which Jinwoo was the Player of the Game.",
+        "**No. 58**, Oct. 9 at Sugar Land: a leadoff solo homer in the ninth off Quirino in a 15-2 win, tying his career high.",
+        "**No. 59**, Oct. 10 at Lake Elsinore: the one that mattered most on the scoreboard. The Seals trailed 5-1 when Jinwoo hit a two-run homer off Illie with two outs in the seventh. They scored three in the ninth and won 6-5. It was his new career high.",
+        "**No. 60**, Oct. 11 at Lake Elsinore: a two-run homer off Jones with nobody out in the eighth inning of a 14-0 win.",
+        "He finished at .300/.410/.667 with 60 home runs and 157 RBI and led MLBC in all three of home runs, RBI and OPS. His 60 homers were 14 more than Omaha's Zan Allen, who was second, and his 157 RBI were 22 more than anyone else. He also walked 13 times in the final sim, more than he struck out (three)."
+      ],
+      "table": {
+        "headers": ["Seals career home runs", "AB", "HR", "AVG"],
+        "aligns": ["left", "right", "right", "right"],
+        "rows": [
+          ["David Rose", "9,508", "499", ".304"],
+          ["**Sung Jinwoo**", "**6,158**", "**499**", "**.313**"],
+          ["Alphonso Navarro", "7,555", "453", ".296"],
+          ["Rio Ruiz", "7,720", "378", ".315"],
+          ["Raylan Givens", "5,928", "333", ".302"]
+        ],
+        "tints": [false, true, false, false, false],
+        "note": "From the Seals' franchise leaders, through the end of 2145. Jinwoo got to 499 in 3,350 fewer at-bats than Rose."
+      },
+      "after": [
+        "The Solicitor's projection two weeks ago gave him a 40% to 62% chance at 60 and a 21% to 42% chance at 500. He landed in between: 60, and one short."
+      ]
+    },
+    {
+      "label": "The finish",
+      "heading": "Five straight wins and a sweep in Lake Elsinore",
+      "paragraphs": [
+        "The Seals went 8-3 in the final sim, all on the road, and won their last five games by a combined 57-14. The last three came at Lake Elsinore, which had already clinched the RL West. The Seals swept them and finished three games back at 90-72.",
+        "It was not enough for the postseason. Erie (96-66) won the wild card, and Midland (92-70) also finished ahead of the Seals. Lake Elsinore, Peoria and Richmond won the RL's three divisions.",
+        "**Tyree Forkin** finished the season with his two best starts: eight scoreless innings in a 1-0 win at Erie on Oct. 6, with Joe Flynn's home run the only run of the game, and a four-hit shutout at Lake Elsinore on Oct. 11. He struck out 17 and did not allow an earned run in 17 innings. **Manuel Tarbox** closed the season with 8 1/3 innings of three-hit ball in the finale, his 15th win.",
+        "\"I like how this group finished,\" the GM said. \"We lost a lot of games in September we shouldn't have lost, and the guys could have packed it in. Instead they went into Lake Elsinore and swept them. That's the clubhouse we want to bring into next year.\""
+      ],
+      "insert": "pitching"
+    },
+    {
+      "label": "The future",
+      "heading": "Prater's first home run",
+      "paragraphs": [
+        "**Frank Prater**, one of the organization's top prospects, made his major league debut on Oct. 1 at Erie and played in 10 of the last 11 games. On Oct. 3 at Rome he hit his first career home run, a three-run shot in the third inning, and was the Player of the Game in a 6-5 win. He hit .184 with 11 strikeouts in 38 at-bats, a first look rather than a verdict.",
+        "With Prater, Oren McLaughin and Tormund Giantsbane all getting their first taste of the majors this fall, the Seals know more about the next wave than they did at the deadline."
+      ],
+      "insert": "batting"
+    },
+    {
+      "label": "The season",
+      "heading": "90 wins, 60 homers, 80 steals",
+      "paragraphs": [
+        "The Seals finished 90-72 with a +44 run differential. They were 33-15 in one-run games. Burton Guster stole 80 bases to lead MLBC, eight more than Edmonton's Alfonso Nieland. Forkin finished third in strikeouts with 196. Flynn drove in 100 runs and Michael Sirin 102.",
+        "Jinwoo's season goes in the books next to the league's best: 60 home runs is the most in MLBC this year by a wide margin. The MLBC single-season record remains Messiah Johnson's 70 for Scranton in 2038, and the Seals' record is 64."
+      ],
+      "insert": "standings"
+    },
+    {
+      "label": "Seals among the MLBC leaders",
+      "heading": "Final leaderboard",
+      "paragraphs": [
+        "Jinwoo led MLBC in home runs, RBI and OPS (1.076, six points ahead of Allen). Guster led in stolen bases, Sirin was sixth, and Forkin was third in strikeouts."
+      ],
+      "insert": "leaders"
+    },
+    {
+      "label": "Up next",
+      "heading": "The offseason, and No. 500",
+      "paragraphs": [
+        "The first order of business is Jinwoo's extension, which the team has said it intends to get done. After that, the Solicitor will be back with the draft, free agency and the first look at 2146. The first home run Jinwoo hits next season will be No. 500 and the Seals' franchise record."
+      ]
+    }
+  ],
+  "footer": "This is the final issue of the 2145 season. Career figures are from the Seals' franchise leaders page through the end of 2145. The Solicitor will return for the offseason."
+}

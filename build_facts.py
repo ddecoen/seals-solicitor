@@ -366,13 +366,18 @@ def fmtv(stat, v):
 
 
 def find_sims(root):
+    """mlbcfile_YYYY_simNN folders in root or in one level of subfolders (e.g. 2145/, 2146/),
+    sorted by season then sim. Returns (sim_no, BoxScores path, folder name, season)."""
     root = os.path.expanduser(root)
+    parents = [root] + [os.path.join(root, d) for d in os.listdir(root) if os.path.isdir(os.path.join(root, d))]
     dirs = []
-    for d in os.listdir(root):
-        m = re.search(r"sim(\d+)$", d)
-        if m and os.path.exists(os.path.join(root, d, "mlbcSeason", "BoxScores.txt")):
-            dirs.append((int(m.group(1)), os.path.join(root, d, "mlbcSeason", "BoxScores.txt"), d))
-    return sorted(dirs)
+    for parent in parents:
+        for d in os.listdir(parent):
+            m = re.search(r"_(\d{4})_sim(\d+)$", d)
+            box = os.path.join(parent, d, "mlbcSeason", "BoxScores.txt")
+            if m and os.path.exists(box) and os.path.getsize(box) > 0:
+                dirs.append((int(m.group(1)), int(m.group(2)), box, d))
+    return [(sim, box, d, yr) for yr, sim, box, d in sorted(set(dirs))]
 
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -410,9 +415,13 @@ def main():
         sims = next((s for r in roots if os.path.isdir(os.path.expanduser(r)) for s in [find_sims(r)] if s), None)
         if not sims:
             sys.exit(f"No mlbcfile_*_simNN folders with BoxScores.txt found in: {', '.join(roots)}")
-        idx = next(i for i, s in enumerate(sims) if s[0] == a.sim) if a.sim else len(sims) - 1
+        if a.sim:
+            yr = sims[-1][3]
+            idx = next(i for i, s in enumerate(sims) if s[0] == a.sim and s[3] == yr)
+        else:
+            idx = len(sims) - 1
         a.box = sims[idx][1]
-        a.prev = sims[idx - 1][1] if idx > 0 else None
+        a.prev = sims[idx - 1][1] if idx > 0 and sims[idx - 1][3] == sims[idx][3] else None
         tag = sims[idx][2]
     issues_dir = os.path.join(HERE, "issues")
     out = a.out or os.path.join(issues_dir, tag)
