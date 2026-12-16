@@ -3,7 +3,7 @@
   "motto": "All the Seals news fit to print",
   "kicker": "Special Edition",
   "headline": "Sung Jinwoo, Among the Greats",
-  "dek": "Eleven seasons, 501 home runs, an MVP, eight Silver Sluggers, nine All-Star teams and a championship, all in a Seals uniform. Where the franchise's home run king stands in MLBC history, and how far he can climb.",
+  "dek": "Eleven seasons, 501 home runs, two MVPs, eight Silver Sluggers, nine All-Star teams and a championship, all in a Seals uniform. Where the franchise's home run king stands in MLBC history, and how far he can climb.",
   "byline": "By the Solicitor Seals desk",
   "skip_games": true,
   "stat_strip": [["501", "Career home runs"], [".313/.403/.619", "Career line"], [".619", "5th in MLBC history in slugging"], ["285", "Home runs from 786"]],
@@ -17,7 +17,7 @@
       "heading": "Eleven seasons, one uniform",
       "paragraphs": [
         "Jinwoo's first full season, 2136, set the tone: .326, 43 home runs, 123 RBI, 131 runs and his first All-Star team and Silver Slugger. From 2136 through 2145 he drove in at least 112 runs and scored at least 103 every season, ten straight years of 100 runs and 100 RBI.",
-        "The last six years have been the best of his career. Starting in 2140 he hit 57, 52, 42, 58, 50 and 60 home runs, 319 in all. He won the MVP in 2143, when he hit .341/.421/.704 with 58 homers and 144 RBI, and set career highs last year with 60 home runs and 157 RBI.",
+        "The last six years have been the best of his career. Starting in 2140 he hit 57, 52, 42, 58, 50 and 60 home runs, 319 in all. He won the MVP in 2143, when he hit .341/.421/.704 with 58 homers and 144 RBI. Last year he set career highs with 60 home runs and 157 RBI and won his second MVP, announced this week.",
         "Along the way he picked up eight Silver Sluggers, nine All-Star selections, two three-homer games, three five-hit games and a cycle. And in 2138 he was in the middle of the lineup for the Seals' last championship team."
       ],
       "table": {
@@ -34,12 +34,12 @@
           ["2142", "157", ".319/.420/.607", "42", "112", "109"],
           ["**2143 (MVP)**", "159", "**.341/.421/.704**", "58", "144", "137"],
           ["2144", "157", ".307/.404/.625", "50", "123", "106"],
-          ["2145", "157", ".300/.405/.667", "**60**", "**157**", "121"],
+          ["**2145 (MVP)**", "157", ".300/.405/.667", "**60**", "**157**", "121"],
           ["2146 (so far)", "9", ".444/.500/.750", "2", "13", "12"],
           ["**Career**", "**1,672**", "**.313/.403/.619**", "**501**", "**1,370**", "**1,274**"]
         ],
-        "tints": [false, false, false, true, false, false, false, false, true, false, false, false, true],
-        "note": "From Jinwoo's league player card, through April 10, 2146. 2138 was the Seals' championship season."
+        "tints": [false, false, false, true, false, false, false, false, true, false, true, false, true],
+        "note": "From Jinwoo's league player card, through April 10, 2146. 2138 was the Seals' championship season. MVP seasons in bold."
       }
     },
     {
@@ -95,7 +95,7 @@
       "label": "The verdict",
       "heading": "A Hall of Famer, with more to write",
       "paragraphs": [
-        "An MVP, eight Silver Sluggers, nine All-Star teams, a championship, ten straight seasons of 100 runs and 100 RBI, a top-five career slugging percentage and the best home run rate of any of the league's great sluggers. If Jinwoo retired today, his case for the Hall of Fame would already be strong.",
+        "Two MVPs, eight Silver Sluggers, nine All-Star teams, a championship, ten straight seasons of 100 runs and 100 RBI, a top-five career slugging percentage and the best home run rate of any of the league's great sluggers. If Jinwoo retired today, his case for the Hall of Fame would already be strong.",
         "He is not retiring. He went 16-for-36 with 13 RBI in the first nine games of 2146. The only real question left is how high on the all-time list he finishes."
       ]
     }
