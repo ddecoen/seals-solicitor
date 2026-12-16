@@ -1,0 +1,104 @@
+{
+  "issue_no": 14,
+  "motto": "All the Seals news fit to print",
+  "kicker": "Special Edition",
+  "headline": "Sung Jinwoo, Among the Greats",
+  "dek": "Eleven seasons, 501 home runs, an MVP, eight Silver Sluggers, nine All-Star teams and a championship, all in a Seals uniform. Where the franchise's home run king stands in MLBC history, and how far he can climb.",
+  "byline": "By the Solicitor Seals desk",
+  "skip_games": true,
+  "stat_strip": [["501", "Career home runs"], [".313/.403/.619", "Career line"], [".619", "5th in MLBC history in slugging"], ["285", "Home runs from 786"]],
+  "lead": [
+    "Idaho Falls took Sung Jinwoo with the second overall pick in the 2132 draft. He has never played a major league game for anyone but San Francisco.",
+    "He debuted in 2135, hit 19 home runs in 104 games, and has not had a full season with fewer than 37 since. Through the first sim of 2146 he has 1,941 hits, 501 home runs, 1,370 RBI and a career line of .313/.403/.619. Earlier this month he passed David Rose to become the Seals' all-time home run leader. This issue is about where he stands in the history of the league."
+  ],
+  "sections": [
+    {
+      "label": "The career",
+      "heading": "Eleven seasons, one uniform",
+      "paragraphs": [
+        "Jinwoo's first full season, 2136, set the tone: .326, 43 home runs, 123 RBI, 131 runs and his first All-Star team and Silver Slugger. From 2136 through 2145 he drove in at least 112 runs and scored at least 103 every season, ten straight years of 100 runs and 100 RBI.",
+        "The last six years have been the best of his career. Starting in 2140 he hit 57, 52, 42, 58, 50 and 60 home runs, 319 in all. He won the MVP in 2143, when he hit .341/.421/.704 with 58 homers and 144 RBI, and set career highs last year with 60 home runs and 157 RBI.",
+        "Along the way he picked up eight Silver Sluggers, nine All-Star selections, two three-homer games, three five-hit games and a cycle. And in 2138 he was in the middle of the lineup for the Seals' last championship team."
+      ],
+      "table": {
+        "headers": ["Year", "G", "AVG/OBP/SLG", "HR", "RBI", "R"],
+        "aligns": ["left", "right", "right", "right", "right", "right"],
+        "rows": [
+          ["2135", "104", ".289/.364/.523", "19", "67", "56"],
+          ["2136", "153", ".326/.411/.608", "43", "123", "131"],
+          ["2137", "154", ".314/.392/.599", "41", "128", "113"],
+          ["2138", "155", ".295/.398/.566", "40", "126", "122"],
+          ["2139", "155", ".281/.365/.528", "37", "122", "103"],
+          ["2140", "157", ".331/.419/.681", "57", "124", "135"],
+          ["2141", "155", ".326/.414/.658", "52", "131", "129"],
+          ["2142", "157", ".319/.420/.607", "42", "112", "109"],
+          ["**2143 (MVP)**", "159", "**.341/.421/.704**", "58", "144", "137"],
+          ["2144", "157", ".307/.404/.625", "50", "123", "106"],
+          ["2145", "157", ".300/.405/.667", "**60**", "**157**", "121"],
+          ["2146 (so far)", "9", ".444/.500/.750", "2", "13", "12"],
+          ["**Career**", "**1,672**", "**.313/.403/.619**", "**501**", "**1,370**", "**1,274**"]
+        ],
+        "tints": [false, false, false, true, false, false, false, false, true, false, false, false, true],
+        "note": "From Jinwoo's league player card, through April 10, 2146. 2138 was the Seals' championship season."
+      }
+    },
+    {
+      "label": "Among the greats",
+      "heading": "Fifth in history in slugging, and homering faster than anyone",
+      "paragraphs": [
+        "Among MLBC players with at least 4,000 plate appearances, Jinwoo's .619 career slugging percentage ranks fifth all-time. Only Clewd Heywood (.669), Omaha's Zan Allen (.667), Colt Seavers (.653) and Reggie Moore (.639) are ahead of him. Allen is the only other active player in the top ten.",
+        "His 501 home runs are tied for 84th in league history, which says more about how long the others played than about Jinwoo. He has 6,194 career at-bats. Most of the 25 players at the top of the list had 9,000 to 11,500.",
+        "Measured by how often he homers, nobody on that list has done it better. Jinwoo has hit a home run every 12.4 at-bats. Of the 25 leaders, the closest is Rube Cordova at 12.6. Dutch van der Linde, the career leader, homered once every 14.7 at-bats."
+      ],
+      "table": {
+        "headers": ["MLBC career HR leaders", "AB", "HR", "AB per HR", "SLG"],
+        "aligns": ["left", "right", "right", "right", "right"],
+        "rows": [
+          ["1. Dutch van der Linde", "11,531", "786", "14.7", ".605"],
+          ["2. Jorge Boseman", "9,519", "724", "13.1", ".589"],
+          ["3. Colt Seavers", "9,710", "718", "13.5", ".653"],
+          ["4. Bob Hoffman", "11,149", "717", "15.6", ".562"],
+          ["5. Razor T. Shines", "10,800", "704", "15.3", ".563"],
+          ["5. Hersh Ford", "11,365", "704", "16.1", ".576"],
+          ["7. MC Zwart", "9,305", "699", "13.3", ".572"],
+          ["8. Carl Felarca", "10,284", "696", "14.8", ".581"],
+          ["9. Malcolm Karty", "11,199", "689", "16.3", ".563"],
+          ["10. Clewd Heywood", "8,938", "671", "13.3", ".669"],
+          ["**T-84. Sung Jinwoo**", "**6,194**", "**501**", "**12.4**", "**.619**"]
+        ],
+        "tints": [false, false, false, false, false, false, false, false, false, false, true],
+        "note": "From the league's career batting leaders, updated through April 11, 2146."
+      }
+    },
+    {
+      "label": "The chase",
+      "heading": "How far he can climb",
+      "paragraphs": [
+        "Van der Linde's record of 786 is 285 home runs away. At 50 a season, Jinwoo would need about five and a half more seasons to get there, which would put him there during his age-37 season. At his 2145 pace of 60, it would take a little under five.",
+        "He is 32 and signed for four seasons. If he averages 50 a year, he would finish the contract with about 700, already in the top ten all-time, and need one more good season after that.",
+        "\"People ask me about 786 all the time,\" Jinwoo said. \"I think about it. I'd be lying if I said I didn't. But I've learned that if I worry about the swing and the team, the numbers take care of themselves. They have so far.\"",
+        "\"We've told Sung he's going to finish his career here, and we meant it,\" the Seals' general manager said. \"When this contract is up, if he's still hitting the way he's hitting, we'll sign him again. I want to be in the building when he hits 787.\""
+      ],
+      "table": {
+        "headers": ["Home runs a season", "Career total after 2149", "Seasons to pass 786"],
+        "aligns": ["left", "right", "right"],
+        "rows": [
+          ["45", "679", "6.4"],
+          ["50", "699", "5.7"],
+          ["55", "719", "5.2"],
+          ["60", "739", "4.8"]
+        ],
+        "note": "Counted from his 501 career home runs through April 10, 2146."
+      }
+    },
+    {
+      "label": "The verdict",
+      "heading": "A Hall of Famer, with more to write",
+      "paragraphs": [
+        "An MVP, eight Silver Sluggers, nine All-Star teams, a championship, ten straight seasons of 100 runs and 100 RBI, a top-five career slugging percentage and the best home run rate of any of the league's great sluggers. If Jinwoo retired today, his case for the Hall of Fame would already be strong.",
+        "He is not retiring. He went 16-for-36 with 13 RBI in the first nine games of 2146. The only real question left is how high on the all-time list he finishes."
+      ]
+    }
+  ],
+  "footer": "Special edition. Career statistics are from Sung Jinwoo's league player card and the MLBC career batting leaders, through the first sim of 2146. Quotes are from Sung Jinwoo and the Seals' general manager."
+}
