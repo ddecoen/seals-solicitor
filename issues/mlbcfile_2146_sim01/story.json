@@ -1,0 +1,80 @@
+{
+  "issue_no": 13,
+  "motto": "All the Seals news fit to print",
+  "kicker": "Seals Beat",
+  "headline": "500, With the Bases Loaded",
+  "dek": "Sung Jinwoo's first home run of 2146 was a game-tying grand slam against Las Vegas, the 500th of his career and the most in Seals history. The Seals won that game in the ninth and went 7-2 on the opening homestand to take first place in the RL West.",
+  "byline": "By the Solicitor Seals desk",
+  "games_heading": "The opening homestand, game by game",
+  "stat_strip": [["500", "Career home run No. 500"], ["501", "Where he stands now"], ["7-2", "Opening homestand"], ["1st", "RL West"]],
+  "lead": [
+    "It took Sung Jinwoo one day of the new season to find No. 500, and he picked the biggest possible moment for it.",
+    "On April 2, the Seals trailed Las Vegas 4-0 in the bottom of the fifth. Joe Flynn singled, Michael Sirin singled, Joel Lasch walked and Burton Guster singled to load the bases. After Dennis Torres struck out, Jinwoo hit a grand slam off Pierre Lafitte that tied the game 4-4. It was the 500th home run of his career, all of them as a Seal, and it moved him past David Rose for the franchise record.",
+    "\"I knew it was coming at some point, and I tried not to think about it,\" Jinwoo said. \"Then the bases are loaded and you just want to drive the ball. When it went out, I thought about every guy who has worn this uniform. Being at the top of that list means a lot to me.\""
+  ],
+  "sections": [
+    {
+      "label": "No. 500",
+      "heading": "A grand slam, then a walk-off",
+      "paragraphs": [
+        "The slam did not win the game by itself. Las Vegas went ahead 5-4 in the seventh, and the Seals tied it in the eighth when Frank Prater walked, stole second and scored on Sirin's single.",
+        "In the ninth, pinch-hitter Roberto Larimore singled, Joe McNiell ran for him, and Guster singled McNiell to third. Torres, who had struck out in front of Jinwoo's slam, singled to drive in the winning run with nobody out. Seals 6, Las Vegas 5. Jinwoo, who went 3-for-4 with four RBI, was the Player of the Game.",
+        "He added No. 501 six days later, a two-out solo home run in the sixth inning against Erie. Larry June followed with a home run of his own, back to back, in a 9-0 win.",
+        "\"Five hundred home runs, every one of them for this franchise,\" the Seals' general manager said. \"That's why we signed him, and that's why he's going to finish his career here. And he's not done.\""
+      ],
+      "table": {
+        "headers": ["Seals career home runs", "HR"],
+        "aligns": ["left", "right"],
+        "rows": [
+          ["**Sung Jinwoo**", "**501**"],
+          ["David Rose", "499"],
+          ["Alphonso Navarro", "453"],
+          ["Rio Ruiz", "378"],
+          ["Raylan Givens", "333"]
+        ],
+        "tints": [true, false, false, false, false],
+        "note": "Through April 10, 2146. The MLBC career record is 786, held by Dutch van der Linde. Jinwoo is 285 away."
+      },
+      "after": [
+        "Jinwoo hit .444 on the homestand with five doubles, two home runs and 13 RBI, and the next number is a long way off. But as he said after the game, \"Five hundred was for this team. The next one is for me.\""
+      ]
+    },
+    {
+      "label": "The homestand",
+      "heading": "Seven of nine, and first place",
+      "paragraphs": [
+        "The Seals opened the season with nine straight home games and won seven, including the last five. They took two of three from Las Vegas and Bangor and swept Erie, which won the wild card last year. At 7-2, they lead Lake Elsinore by one game in the RL West.",
+        "**Larry June** was the Player of the Game three times. He hit .394 with four home runs and 14 RBI, including two homers and five RBI in an 8-6 win over Bangor on April 6. Torres hit .382 in his first nine games as a Seal, stole eight bases to lead MLBC and finished the homestand with a 3-for-3 game and the Player of the Game award in a 15-10 win over Erie.",
+        "Prater hit two home runs in a loss to Bangor on April 5, and Tormund Giantsbane hit .333 with seven RBI in his first nine games as an everyday player."
+      ],
+      "insert": "batting"
+    },
+    {
+      "label": "On the mound",
+      "heading": "McLaughin shines, Wyatt settles in",
+      "paragraphs": [
+        "The new ace had a rough debut. Bray Wyatt gave up 12 hits and seven runs in 6 1/3 innings on Opening Day, a 9-3 loss to Las Vegas and Forrest Fenn. He was much better his next time out: eight innings, three runs and no walks in a 5-3 win over Bangor.",
+        "**Oren McLaughin**, pitching second in the rotation, threw 7 2/3 scoreless innings in the 9-0 win over Erie, the best start of the homestand. Manuel Tarbox won both of his starts, and Clarence Kampen saved four games without allowing a hit.",
+        "The rest of the bullpen is still finding its footing. Rory Kelly allowed nine hits and four runs in three innings, and Greg Blackman and Irv Tat combined to allow nine runs in 10 1/3 innings."
+      ],
+      "insert": "pitching"
+    },
+    {
+      "label": "The race",
+      "heading": "Early, but a good start",
+      "paragraphs": [
+        "Nine games is not much of a sample. But the Seals have outscored their opponents 63-48, they have the best record in the RL West, and they have done it without much from Guster, who hit .237."
+      ],
+      "insert": "standings"
+    },
+    {
+      "label": "Seals among the MLBC leaders",
+      "heading": "Torres leads in steals, Kampen in saves",
+      "paragraphs": [
+        "Torres leads MLBC with eight stolen bases and Kampen is tied for the lead with four saves. June is second in RBI and Jinwoo third."
+      ],
+      "insert": "leaders"
+    }
+  ],
+  "footer": "Quotes from Sung Jinwoo and the Seals' general manager. The Solicitor is published after every sim."
+}
